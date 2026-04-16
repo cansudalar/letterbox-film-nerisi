@@ -1,0 +1,48 @@
+============================================================
+LETTERBOXD DETAY VERİ SETİ - ÖZET
+============================================================
+Toplam film: 100
+
+PUAN (0-5):
+  ortalama : 3.99
+  medyan   : 4.04
+  min/max  : 2.82 / 4.59
+  std      : 0.32
+
+SÜRE (dakika):
+  ortalama : 128
+  medyan   : 129
+  min/max  : 81 / 181
+
+YIL:
+  en eski  : 1972
+  en yeni  : 2025
+  ortalama : 2012
+
+OY SAYISI:
+  toplam   : 308,543,930
+  ortalama : 3,085,439
+
+EN ÇOK GEÇEN 10 TÜR:
+  Comedy               51
+  Drama                48
+  Thriller             24
+  Adventure            22
+  Science Fiction      21
+  Action               19
+  Romance              16
+  Crime                16
+  Horror               12
+  Animation            12
+
+EN YÜKSEK PUANLI 10 FİLM:
+  4.59  The Shawshank Redemption (1994)
+  4.53  Parasite (2019)
+  4.52  The Godfather (1972)
+  4.49  The Dark Knight (2008)
+  4.44  Interstellar (2014)
+  4.44  Spirited Away (2001)
+  4.42  Whiplash (2014)
+  4.40  Spider-Man: Across the Spider-Verse (2023)
+  4.39  Spider-Man: Into the Spider-Verse (2018)
+  4.39  The Lord of the Rings: The Fellowship of the Ring (2001)

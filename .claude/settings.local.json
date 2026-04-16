@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py --version)",
+      "Bash(where py:*)",
+      "Bash(where winget:*)",
+      "Bash(winget --version)",
+      "Bash(winget install:*)",
+      "Read(//c/Users/lenovo/AppData/Local/Programs/Python//**)",
+      "Read(//c/Program Files/Python312/**)",
+      "Bash(\"/c/Users/lenovo/AppData/Local/Programs/Python/Python312/python.exe\" --version)",
+      "Bash(\"/c/Users/lenovo/AppData/Local/Programs/Python/Python312/python.exe\" -m pip --version)",
+      "Bash(\"/c/Users/lenovo/AppData/Local/Programs/Python/Python312/python.exe\" -m venv .venv)",
+      "Bash(./.venv/Scripts/python.exe --version)",
+      "Bash(./.venv/Scripts/python.exe -m pip install --upgrade pip)",
+      "Bash(./.venv/Scripts/python.exe -m pip install -r requirements.txt)",
+      "Bash(./.venv/Scripts/python.exe -c ':*)",
+      "Bash(./.venv/Scripts/python.exe -m pip install cloudscraper)",
+      "Bash(./.venv/Scripts/python.exe scraper.py)",
+      "Bash(./.venv/Scripts/python.exe -X utf8 -c ':*)",
+      "Bash(explorer \"C:\\\\Users\\\\lenovo\\\\OneDrive\\\\Masaüstü\\\\letterbox\\\\data\")",
+      "Bash(./.venv/Scripts/python.exe -m pip install pandas matplotlib)",
+      "Bash(wait b0heoikg9:*)",
+      "Bash(./.venv/Scripts/python.exe -X utf8 analysis.py)",
+      "Bash(./.venv/Scripts/python.exe -X utf8 recommender.py mutlu --limit 5)",
+      "Bash(./.venv/Scripts/python.exe -X utf8 recommender.py heyecan --limit 5)",
+      "Bash(./.venv/Scripts/python.exe -X utf8 recommender.py dusunceli --limit 5)",
+      "Bash(./.venv/Scripts/python.exe -c \"import json; d=json.load\\(open\\('C:/Users/lenovo/OneDrive/Masaüstü/letterbox/data/films_detail.json',encoding='utf-8'\\)\\); print\\('detay film sayısı:', len\\(d\\)\\)\")",
+      "Bash(ls data/*.json)",
+      "Bash(./.venv/Scripts/python.exe -X utf8 similarity.py interstellar --limit 5)",
+      "Bash(./.venv/Scripts/python.exe -X utf8 similarity.py parasite-2019 --limit 5)",
+      "Bash(./.venv/Scripts/python.exe -m py_compile scraper.py analysis.py recommender.py similarity.py app.py)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(./.venv/Scripts/python.exe -m pip install openpyxl)",
+      "Bash('C:\\\\Users\\\\lenovo\\\\OneDrive\\\\Masaüstü\\\\letterbox\\\\.venv\\\\Scripts\\\\python.exe' \"C:\\\\Users\\\\lenovo\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\0f352e2d-d3f0-4b53-9804-ea0a97df4793\\\\99d5a46c-567c-4ab6-9a37-dbb6f40391a7\\\\skills\\\\docx\\\\scripts\\\\office\\\\pack.py\" 'C:\\\\Users\\\\lenovo\\\\OneDrive\\\\Masaüstü\\\\letterbox\\\\_rapor_build' 'C:\\\\Users\\\\lenovo\\\\OneDrive\\\\Masaüstü\\\\2025-2026 bahar\\\\obj.programmierung\\\\Proje Raporu.docx' --original 'C:\\\\Users\\\\lenovo\\\\OneDrive\\\\Masaüstü\\\\2025-2026 bahar\\\\obj.programmierung\\\\Proje Raporu.docx')",
+      "Bash(PYTHONIOENCODING=utf-8 PYTHONUTF8=1 '/c/Users/lenovo/OneDrive/Masaüstü/letterbox/.venv/Scripts/python.exe' -X utf8 \"C:\\\\Users\\\\lenovo\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\0f352e2d-d3f0-4b53-9804-ea0a97df4793\\\\99d5a46c-567c-4ab6-9a37-dbb6f40391a7\\\\skills\\\\docx\\\\scripts\\\\office\\\\pack.py\" 'C:\\\\Users\\\\lenovo\\\\OneDrive\\\\Masaüstü\\\\letterbox\\\\_rapor_build' 'C:\\\\Users\\\\lenovo\\\\OneDrive\\\\Masaüstü\\\\2025-2026 bahar\\\\obj.programmierung\\\\Proje Raporu.docx' --original 'C:\\\\Users\\\\lenovo\\\\OneDrive\\\\Masaüstü\\\\2025-2026 bahar\\\\obj.programmierung\\\\Proje Raporu.docx')",
+      "Bash(gh auth:*)"
+    ]
+  }
+}

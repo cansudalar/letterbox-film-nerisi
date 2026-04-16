@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "get-out-2017",
+    "title": "Get Out",
+    "url": "https://letterboxd.com/film/get-out-2017/",
+    "film_id": "353117",
+    "average_rating": 4.14
+  },
+  {
+    "slug": "midsommar",
+    "title": "Midsommar",
+    "url": "https://letterboxd.com/film/midsommar/",
+    "film_id": "459564",
+    "average_rating": 3.75
+  },
+  {
+    "slug": "the-batman",
+    "title": "The Batman",
+    "url": "https://letterboxd.com/film/the-batman/",
+    "film_id": "348914",
+    "average_rating": 4.02
+  },
+  {
+    "slug": "knives-out-2019",
+    "title": "Knives Out",
+    "url": "https://letterboxd.com/film/knives-out-2019/",
+    "film_id": "475370",
+    "average_rating": 3.96
+  },
+  {
+    "slug": "se7en",
+    "title": "Se7en",
+    "url": "https://letterboxd.com/film/se7en/",
+    "film_id": "51345",
+    "average_rating": 4.37
+  },
+  {
+    "slug": "weapons-2025",
+    "title": "Weapons",
+    "url": "https://letterboxd.com/film/weapons-2025/",
+    "film_id": "972109",
+    "average_rating": 3.61
+  },
+  {
+    "slug": "shutter-island",
+    "title": "Shutter Island",
+    "url": "https://letterboxd.com/film/shutter-island/",
+    "film_id": "45409",
+    "average_rating": 4.18
+  },
+  {
+    "slug": "gone-girl",
+    "title": "Gone Girl",
+    "url": "https://letterboxd.com/film/gone-girl/",
+    "film_id": "149857",
+    "average_rating": 4.07
+  },
+  {
+    "slug": "donnie-darko",
+    "title": "Donnie Darko",
+    "url": "https://letterboxd.com/film/donnie-darko/",
+    "film_id": "51910",
+    "average_rating": 3.97
+  },
+  {
+    "slug": "hereditary",
+    "title": "Hereditary",
+    "url": "https://letterboxd.com/film/hereditary/",
+    "film_id": "424348",
+    "average_rating": 3.93
+  },
+  {
+    "slug": "glass-onion",
+    "title": "Glass Onion",
+    "url": "https://letterboxd.com/film/glass-onion/",
+    "film_id": "586723",
+    "average_rating": 3.37
+  },
+  {
+    "slug": "arrival-2016",
+    "title": "Arrival",
+    "url": "https://letterboxd.com/film/arrival-2016/",
+    "film_id": "257426",
+    "average_rating": 4.14
+  },
+  {
+    "slug": "wake-up-dead-man",
+    "title": "Wake Up Dead Man",
+    "url": "https://letterboxd.com/film/wake-up-dead-man/",
+    "film_id": "729113",
+    "average_rating": 3.78
+  },
+  {
+    "slug": "scream",
+    "title": "Scream",
+    "url": "https://letterboxd.com/film/scream/",
+    "film_id": "49455",
+    "average_rating": 4.02
+  },
+  {
+    "slug": "memento",
+    "title": "Memento",
+    "url": "https://letterboxd.com/film/memento/",
+    "film_id": "51973",
+    "average_rating": 4.18
+  },
+  {
+    "slug": "us-2019",
+    "title": "Us",
+    "url": "https://letterboxd.com/film/us-2019/",
+    "film_id": "390520",
+    "average_rating": 3.64
+  },
+  {
+    "slug": "longlegs",
+    "title": "Longlegs",
+    "url": "https://letterboxd.com/film/longlegs/",
+    "film_id": "1110059",
+    "average_rating": 3.3
+  },
+  {
+    "slug": "2001-a-space-odyssey",
+    "title": "2001: A Space Odyssey",
+    "url": "https://letterboxd.com/film/2001-a-space-odyssey/",
+    "film_id": "51987",
+    "average_rating": 4.25
+  },
+  {
+    "slug": "oldboy",
+    "title": "Oldboy",
+    "url": "https://letterboxd.com/film/oldboy/",
+    "film_id": "51454",
+    "average_rating": 4.37
+  },
+  {
+    "slug": "zodiac",
+    "title": "Zodiac",
+    "url": "https://letterboxd.com/film/zodiac/",
+    "film_id": "50659",
+    "average_rating": 4.02
+  },
+  {
+    "slug": "anatomy-of-a-fall",
+    "title": "Anatomy of a Fall",
+    "url": "https://letterboxd.com/film/anatomy-of-a-fall/",
+    "film_id": "822093",
+    "average_rating": 4.12
+  },
+  {
+    "slug": "the-prestige",
+    "title": "The Prestige",
+    "url": "https://letterboxd.com/film/the-prestige/",
+    "film_id": "51147",
+    "average_rating": 4.28
+  },
+  {
+    "slug": "mulholland-drive",
+    "title": "Mulholland Drive",
+    "url": "https://letterboxd.com/film/mulholland-drive/",
+    "film_id": "51171",
+    "average_rating": 4.26
+  },
+  {
+    "slug": "zootopia-2",
+    "title": "Zootopia 2",
+    "url": "https://letterboxd.com/film/zootopia-2/",
+    "film_id": "977342",
+    "average_rating": 3.7
+  },
+  {
+    "slug": "eyes-wide-shut",
+    "title": "Eyes Wide Shut",
+    "url": "https://letterboxd.com/film/eyes-wide-shut/",
+    "film_id": "51717",
+    "average_rating": 3.99
+  },
+  {
+    "slug": "psycho",
+    "title": "Psycho",
+    "url": "https://letterboxd.com/film/psycho/",
+    "film_id": "51578",
+    "average_rating": 4.31
+  },
+  {
+    "slug": "barbarian-2022",
+    "title": "Barbarian",
+    "url": "https://letterboxd.com/film/barbarian-2022/",
+    "film_id": "819648",
+    "average_rating": 3.44
+  },
+  {
+    "slug": "the-thing",
+    "title": "The Thing",
+    "url": "https://letterboxd.com/film/the-thing/",
+    "film_id": "51155",
+    "average_rating": 4.35
+  },
+  {
+    "slug": "the-housemaid-2025",
+    "title": "The Housemaid",
+    "url": "https://letterboxd.com/film/the-housemaid-2025/",
+    "film_id": "1255319",
+    "average_rating": 3.04
+  },
+  {
+    "slug": "the-sixth-sense",
+    "title": "The Sixth Sense",
+    "url": "https://letterboxd.com/film/the-sixth-sense/",
+    "film_id": "51407",
+    "average_rating": 4.09
+  },
+  {
+    "slug": "dont-worry-darling",
+    "title": "Don't Worry Darling",
+    "url": "https://letterboxd.com/film/dont-worry-darling/",
+    "film_id": "546347",
+    "average_rating": 3.09
+  },
+  {
+    "slug": "blue-velvet",
+    "title": "Blue Velvet",
+    "url": "https://letterboxd.com/film/blue-velvet/",
+    "film_id": "51359",
+    "average_rating": 4.06
+  },
+  {
+    "slug": "bodies-bodies-bodies",
+    "title": "Bodies Bodies Bodies",
+    "url": "https://letterboxd.com/film/bodies-bodies-bodies/",
+    "film_id": "449442",
+    "average_rating": 3.27
+  },
+  {
+    "slug": "stranger-things-5-the-finale",
+    "title": "Stranger Things 5: The Finale",
+    "url": "https://letterboxd.com/film/stranger-things-5-the-finale/",
+    "film_id": "1440334",
+    "average_rating": 3.05
+  },
+  {
+    "slug": "smile-2022",
+    "title": "Smile",
+    "url": "https://letterboxd.com/film/smile-2022/",
+    "film_id": "793883",
+    "average_rating": 2.86
+  },
+  {
+    "slug": "the-maze-runner",
+    "title": "The Maze Runner",
+    "url": "https://letterboxd.com/film/the-maze-runner/",
+    "film_id": "142549",
+    "average_rating": 3.53
+  },
+  {
+    "slug": "the-hateful-eight",
+    "title": "The Hateful Eight",
+    "url": "https://letterboxd.com/film/the-hateful-eight/",
+    "film_id": "197012",
+    "average_rating": 4.02
+  },
+  {
+    "slug": "final-destination-bloodlines",
+    "title": "Final Destination Bloodlines",
+    "url": "https://letterboxd.com/film/final-destination-bloodlines/",
+    "film_id": "502622",
+    "average_rating": 3.21
+  },
+  {
+    "slug": "vertigo",
+    "title": "Vertigo",
+    "url": "https://letterboxd.com/film/vertigo/",
+    "film_id": "51669",
+    "average_rating": 4.22
+  },
+  {
+    "slug": "last-night-in-soho",
+    "title": "Last Night in Soho",
+    "url": "https://letterboxd.com/film/last-night-in-soho/",
+    "film_id": "505000",
+    "average_rating": 3.44
+  },
+  {
+    "slug": "saw",
+    "title": "Saw",
+    "url": "https://letterboxd.com/film/saw/",
+    "film_id": "51875",
+    "average_rating": 3.67
+  },
+  {
+    "slug": "squid-game",
+    "title": "Squid Game",
+    "url": "https://letterboxd.com/film/squid-game/",
+    "film_id": "787181",
+    "average_rating": 3.73
+  },
+  {
+    "slug": "the-killing-of-a-sacred-deer",
+    "title": "The Killing of a Sacred Deer",
+    "url": "https://letterboxd.com/film/the-killing-of-a-sacred-deer/",
+    "film_id": "333310",
+    "average_rating": 3.7
+  },
+  {
+    "slug": "smile-2-2024",
+    "title": "Smile 2",
+    "url": "https://letterboxd.com/film/smile-2-2024/",
+    "film_id": "992360",
+    "average_rating": 3.2
+  },
+  {
+    "slug": "rear-window",
+    "title": "Rear Window",
+    "url": "https://letterboxd.com/film/rear-window/",
+    "film_id": "51552",
+    "average_rating": 4.36
+  },
+  {
+    "slug": "the-blair-witch-project",
+    "title": "The Blair Witch Project",
+    "url": "https://letterboxd.com/film/the-blair-witch-project/",
+    "film_id": "50159",
+    "average_rating": 3.27
+  },
+  {
+    "slug": "citizen-kane",
+    "title": "Citizen Kane",
+    "url": "https://letterboxd.com/film/citizen-kane/",
+    "film_id": "2702",
+    "average_rating": 4.19
+  },
+  {
+    "slug": "blink-twice",
+    "title": "Blink Twice",
+    "url": "https://letterboxd.com/film/blink-twice/",
+    "film_id": "756042",
+    "average_rating": 3.35
+  },
+  {
+    "slug": "scream-2022",
+    "title": "Scream",
+    "url": "https://letterboxd.com/film/scream-2022/",
+    "film_id": "572119",
+    "average_rating": 3.24
+  },
+  {
+    "slug": "incendies",
+    "title": "Incendies",
+    "url": "https://letterboxd.com/film/incendies/",
+    "film_id": "18627",
+    "average_rating": 4.44
+  },
+  {
+    "slug": "it-follows",
+    "title": "It Follows",
+    "url": "https://letterboxd.com/film/it-follows/",
+    "film_id": "193554",
+    "average_rating": 3.41
+  },
+  {
+    "slug": "the-cabin-in-the-woods",
+    "title": "The Cabin in the Woods",
+    "url": "https://letterboxd.com/film/the-cabin-in-the-woods/",
+    "film_id": "37598",
+    "average_rating": 3.37
+  },
+  {
+    "slug": "leave-the-world-behind-2023",
+    "title": "Leave the World Behind",
+    "url": "https://letterboxd.com/film/leave-the-world-behind-2023/",
+    "film_id": "648869",
+    "average_rating": 2.84
+  },
+  {
+    "slug": "suspiria-2018",
+    "title": "Suspiria",
+    "url": "https://letterboxd.com/film/suspiria-2018/",
+    "film_id": "293066",
+    "average_rating": 3.73
+  },
+  {
+    "slug": "scream-2",
+    "title": "Scream 2",
+    "url": "https://letterboxd.com/film/scream-2/",
+    "film_id": "49454",
+    "average_rating": 3.26
+  },
+  {
+    "slug": "enola-holmes",
+    "title": "Enola Holmes",
+    "url": "https://letterboxd.com/film/enola-holmes/",
+    "film_id": "427852",
+    "average_rating": 3.15
+  },
+  {
+    "slug": "scooby-doo",
+    "title": "Scooby-Doo",
+    "url": "https://letterboxd.com/film/scooby-doo/",
+    "film_id": "46964",
+    "average_rating": 3.43
+  },
+  {
+    "slug": "im-thinking-of-ending-things",
+    "title": "I'm Thinking of Ending Things",
+    "url": "https://letterboxd.com/film/im-thinking-of-ending-things/",
+    "film_id": "430806",
+    "average_rating": 3.46
+  },
+  {
+    "slug": "enemy",
+    "title": "Enemy",
+    "url": "https://letterboxd.com/film/enemy/",
+    "film_id": "132034",
+    "average_rating": 3.56
+  },
+  {
+    "slug": "the-girl-with-the-dragon-tattoo-2011",
+    "title": "The Girl with the Dragon Tattoo",
+    "url": "https://letterboxd.com/film/the-girl-with-the-dragon-tattoo-2011/",
+    "film_id": "1086",
+    "average_rating": 3.9
+  },
+  {
+    "slug": "wandavision",
+    "title": "WandaVision",
+    "url": "https://letterboxd.com/film/wandavision/",
+    "film_id": "671813",
+    "average_rating": 3.78
+  },
+  {
+    "slug": "the-game",
+    "title": "The Game",
+    "url": "https://letterboxd.com/film/the-game/",
+    "film_id": "50168",
+    "average_rating": 3.81
+  },
+  {
+    "slug": "monster-2023",
+    "title": "Monster",
+    "url": "https://letterboxd.com/film/monster-2023/",
+    "film_id": "947030",
+    "average_rating": 4.34
+  },
+  {
+    "slug": "lost-highway",
+    "title": "Lost Highway",
+    "url": "https://letterboxd.com/film/lost-highway/",
+    "film_id": "51486",
+    "average_rating": 4.11
+  },
+  {
+    "slug": "sinister",
+    "title": "Sinister",
+    "url": "https://letterboxd.com/film/sinister/",
+    "film_id": "68956",
+    "average_rating": 3.37
+  },
+  {
+    "slug": "prometheus",
+    "title": "Prometheus",
+    "url": "https://letterboxd.com/film/prometheus/",
+    "film_id": "58486",
+    "average_rating": 3.31
+  },
+  {
+    "slug": "chinatown",
+    "title": "Chinatown",
+    "url": "https://letterboxd.com/film/chinatown/",
+    "film_id": "51323",
+    "average_rating": 4.3
+  },
+  {
+    "slug": "twin-peaks-fire-walk-with-me",
+    "title": "Twin Peaks: Fire Walk with Me",
+    "url": "https://letterboxd.com/film/twin-peaks-fire-walk-with-me/",
+    "film_id": "50682",
+    "average_rating": 4.33
+  },
+  {
+    "slug": "immaculate-2024",
+    "title": "Immaculate",
+    "url": "https://letterboxd.com/film/immaculate-2024/",
+    "film_id": "938894",
+    "average_rating": 2.88
+  },
+  {
+    "slug": "cure",
+    "title": "Cure",
+    "url": "https://letterboxd.com/film/cure/",
+    "film_id": "28195",
+    "average_rating": 4.28
+  },
+  {
+    "slug": "fear-street-1994",
+    "title": "Fear Street: 1994",
+    "url": "https://letterboxd.com/film/fear-street-1994/",
+    "film_id": "518787",
+    "average_rating": 3.16
+  },
+  {
+    "slug": "clue",
+    "title": "Clue",
+    "url": "https://letterboxd.com/film/clue/",
+    "film_id": "42531",
+    "average_rating": 3.91
+  }
+]

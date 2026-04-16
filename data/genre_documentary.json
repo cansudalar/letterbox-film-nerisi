@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "paris-is-burning",
+    "title": "Paris Is Burning",
+    "url": "https://letterboxd.com/film/paris-is-burning/",
+    "film_id": "31355",
+    "average_rating": 4.55
+  },
+  {
+    "slug": "stop-making-sense",
+    "title": "Stop Making Sense",
+    "url": "https://letterboxd.com/film/stop-making-sense/",
+    "film_id": "37004",
+    "average_rating": 4.68
+  },
+  {
+    "slug": "unknown-number-the-high-school-catfish",
+    "title": "Unknown Number: The High School Catfish",
+    "url": "https://letterboxd.com/film/unknown-number-the-high-school-catfish/",
+    "film_id": "1393775",
+    "average_rating": 2.75
+  },
+  {
+    "slug": "free-solo",
+    "title": "Free Solo",
+    "url": "https://letterboxd.com/film/free-solo/",
+    "film_id": "444617",
+    "average_rating": 4.06
+  },
+  {
+    "slug": "no-other-land",
+    "title": "No Other Land",
+    "url": "https://letterboxd.com/film/no-other-land/",
+    "film_id": "1115874",
+    "average_rating": 4.6
+  },
+  {
+    "slug": "jackass-forever",
+    "title": "Jackass Forever",
+    "url": "https://letterboxd.com/film/jackass-forever/",
+    "film_id": "581946",
+    "average_rating": 3.55
+  },
+  {
+    "slug": "the-perfect-neighbour",
+    "title": "The Perfect Neighbor",
+    "url": "https://letterboxd.com/film/the-perfect-neighbour/",
+    "film_id": "1284157",
+    "average_rating": 3.69
+  },
+  {
+    "slug": "the-act-of-killing",
+    "title": "The Act of Killing",
+    "url": "https://letterboxd.com/film/the-act-of-killing/",
+    "film_id": "97106",
+    "average_rating": 4.42
+  },
+  {
+    "slug": "louis-theroux-inside-the-manosphere",
+    "title": "Louis Theroux: Inside the Manosphere",
+    "url": "https://letterboxd.com/film/louis-theroux-inside-the-manosphere/",
+    "film_id": "1499917",
+    "average_rating": 3.24
+  },
+  {
+    "slug": "grizzly-man",
+    "title": "Grizzly Man",
+    "url": "https://letterboxd.com/film/grizzly-man/",
+    "film_id": "51609",
+    "average_rating": 4.14
+  },
+  {
+    "slug": "miss-americana",
+    "title": "Miss Americana",
+    "url": "https://letterboxd.com/film/miss-americana/",
+    "film_id": "579002",
+    "average_rating": 4.03
+  },
+  {
+    "slug": "fire-of-love-2022",
+    "title": "Fire of Love",
+    "url": "https://letterboxd.com/film/fire-of-love-2022/",
+    "film_id": "819863",
+    "average_rating": 4.15
+  },
+  {
+    "slug": "koyaanisqatsi",
+    "title": "Koyaanisqatsi",
+    "url": "https://letterboxd.com/film/koyaanisqatsi/",
+    "film_id": "45419",
+    "average_rating": 4.33
+  },
+  {
+    "slug": "man-with-a-movie-camera",
+    "title": "Man with a Movie Camera",
+    "url": "https://letterboxd.com/film/man-with-a-movie-camera/",
+    "film_id": "35411",
+    "average_rating": 4.27
+  },
+  {
+    "slug": "the-social-dilemma",
+    "title": "The Social Dilemma",
+    "url": "https://letterboxd.com/film/the-social-dilemma/",
+    "film_id": "581924",
+    "average_rating": 3.26
+  },
+  {
+    "slug": "harry-potter-20th-anniversary-return-to-hogwarts",
+    "title": "Harry Potter 20th Anniversary: Return to Hogwarts",
+    "url": "https://letterboxd.com/film/harry-potter-20th-anniversary-return-to-hogwarts/",
+    "film_id": "809443",
+    "average_rating": 3.85
+  },
+  {
+    "slug": "dear-zachary-a-letter-to-a-son-about-his-father",
+    "title": "Dear Zachary: A Letter to a Son About His Father",
+    "url": "https://letterboxd.com/film/dear-zachary-a-letter-to-a-son-about-his-father/",
+    "film_id": "42260",
+    "average_rating": 4.4
+  },
+  {
+    "slug": "jackass-the-movie",
+    "title": "Jackass: The Movie",
+    "url": "https://letterboxd.com/film/jackass-the-movie/",
+    "film_id": "47430",
+    "average_rating": 3.41
+  },
+  {
+    "slug": "no-half-measures-creating-the-final-season-of-breaking-bad",
+    "title": "No Half Measures: Creating the Final Season of Breaking Bad",
+    "url": "https://letterboxd.com/film/no-half-measures-creating-the-final-season-of-breaking-bad/",
+    "film_id": "167972",
+    "average_rating": 4.68
+  },
+  {
+    "slug": "amy-2015",
+    "title": "Amy",
+    "url": "https://letterboxd.com/film/amy-2015/",
+    "film_id": "259395",
+    "average_rating": 4.05
+  },
+  {
+    "slug": "my-octopus-teacher",
+    "title": "My Octopus Teacher",
+    "url": "https://letterboxd.com/film/my-octopus-teacher/",
+    "film_id": "606323",
+    "average_rating": 3.83
+  },
+  {
+    "slug": "haxan",
+    "title": "Häxan",
+    "url": "https://letterboxd.com/film/haxan/",
+    "film_id": "8871",
+    "average_rating": 4.04
+  },
+  {
+    "slug": "13th",
+    "title": "13th",
+    "url": "https://letterboxd.com/film/13th/",
+    "film_id": "342037",
+    "average_rating": 4.31
+  },
+  {
+    "slug": "flee-2021",
+    "title": "Flee",
+    "url": "https://letterboxd.com/film/flee-2021/",
+    "film_id": "605193",
+    "average_rating": 4.22
+  },
+  {
+    "slug": "moonage-daydream",
+    "title": "Moonage Daydream",
+    "url": "https://letterboxd.com/film/moonage-daydream/",
+    "film_id": "861294",
+    "average_rating": 4.04
+  },
+  {
+    "slug": "piece-by-piece-2024",
+    "title": "Piece By Piece",
+    "url": "https://letterboxd.com/film/piece-by-piece-2024/",
+    "film_id": "1119632",
+    "average_rating": 3.62
+  },
+  {
+    "slug": "american-animals",
+    "title": "American Animals",
+    "url": "https://letterboxd.com/film/american-animals/",
+    "film_id": "420563",
+    "average_rating": 3.66
+  },
+  {
+    "slug": "tiger-king",
+    "title": "Tiger King",
+    "url": "https://letterboxd.com/film/tiger-king/",
+    "film_id": "609392",
+    "average_rating": 3.5
+  },
+  {
+    "slug": "the-beatles-get-back",
+    "title": "The Beatles: Get Back",
+    "url": "https://letterboxd.com/film/the-beatles-get-back/",
+    "film_id": "795755",
+    "average_rating": 4.54
+  },
+  {
+    "slug": "f-for-fake",
+    "title": "F for Fake",
+    "url": "https://letterboxd.com/film/f-for-fake/",
+    "film_id": "22119",
+    "average_rating": 4.21
+  },
+  {
+    "slug": "all-the-beauty-and-the-bloodshed",
+    "title": "All the Beauty and the Bloodshed",
+    "url": "https://letterboxd.com/film/all-the-beauty-and-the-bloodshed/",
+    "film_id": "905001",
+    "average_rating": 4.23
+  },
+  {
+    "slug": "the-gleaners-and-i",
+    "title": "The Gleaners and I",
+    "url": "https://letterboxd.com/film/the-gleaners-and-i/",
+    "film_id": "20796",
+    "average_rating": 4.26
+  },
+  {
+    "slug": "three-identical-strangers",
+    "title": "Three Identical Strangers",
+    "url": "https://letterboxd.com/film/three-identical-strangers/",
+    "film_id": "420458",
+    "average_rating": 3.71
+  },
+  {
+    "slug": "the-last-dance-2020",
+    "title": "The Last Dance",
+    "url": "https://letterboxd.com/film/the-last-dance-2020/",
+    "film_id": "617825",
+    "average_rating": 4.45
+  },
+  {
+    "slug": "sans-soleil",
+    "title": "Sans Soleil",
+    "url": "https://letterboxd.com/film/sans-soleil/",
+    "film_id": "50971",
+    "average_rating": 4.22
+  },
+  {
+    "slug": "senna",
+    "title": "Senna",
+    "url": "https://letterboxd.com/film/senna/",
+    "film_id": "7785",
+    "average_rating": 4.26
+  },
+  {
+    "slug": "jackass-number-two",
+    "title": "Jackass Number Two",
+    "url": "https://letterboxd.com/film/jackass-number-two/",
+    "film_id": "44806",
+    "average_rating": 3.55
+  },
+  {
+    "slug": "folklore-the-long-pond-studio-sessions",
+    "title": "Folklore: The Long Pond Studio Sessions",
+    "url": "https://letterboxd.com/film/folklore-the-long-pond-studio-sessions/",
+    "film_id": "687816",
+    "average_rating": 4.49
+  },
+  {
+    "slug": "its-never-over-jeff-buckley",
+    "title": "It's Never Over, Jeff Buckley",
+    "url": "https://letterboxd.com/film/its-never-over-jeff-buckley/",
+    "film_id": "1284043",
+    "average_rating": 4.29
+  },
+  {
+    "slug": "grey-gardens",
+    "title": "Grey Gardens",
+    "url": "https://letterboxd.com/film/grey-gardens/",
+    "film_id": "41055",
+    "average_rating": 4.08
+  },
+  {
+    "slug": "i-am-not-your-negro",
+    "title": "I Am Not Your Negro",
+    "url": "https://letterboxd.com/film/i-am-not-your-negro/",
+    "film_id": "345176",
+    "average_rating": 4.2
+  },
+  {
+    "slug": "news-from-home",
+    "title": "News from Home",
+    "url": "https://letterboxd.com/film/news-from-home/",
+    "film_id": "73382",
+    "average_rating": 4.11
+  },
+  {
+    "slug": "as-i-was-moving-ahead-occasionally-i-saw",
+    "title": "As I Was Moving Ahead, Occasionally I Saw Brief Glimpses of Beauty",
+    "url": "https://letterboxd.com/film/as-i-was-moving-ahead-occasionally-i-saw/",
+    "film_id": "101559",
+    "average_rating": 4.51
+  },
+  {
+    "slug": "night-and-fog",
+    "title": "Night and Fog",
+    "url": "https://letterboxd.com/film/night-and-fog/",
+    "film_id": "51349",
+    "average_rating": 4.56
+  },
+  {
+    "slug": "fyre-2019",
+    "title": "Fyre",
+    "url": "https://letterboxd.com/film/fyre-2019/",
+    "film_id": "496262",
+    "average_rating": 3.35
+  },
+  {
+    "slug": "bowling-for-columbine",
+    "title": "Bowling for Columbine",
+    "url": "https://letterboxd.com/film/bowling-for-columbine/",
+    "film_id": "51035",
+    "average_rating": 3.94
+  },
+  {
+    "slug": "wont-you-be-my-neighbor",
+    "title": "Won't You Be My Neighbor?",
+    "url": "https://letterboxd.com/film/wont-you-be-my-neighbor/",
+    "film_id": "420471",
+    "average_rating": 4.19
+  },
+  {
+    "slug": "will-harper",
+    "title": "Will & Harper",
+    "url": "https://letterboxd.com/film/will-harper/",
+    "film_id": "1098320",
+    "average_rating": 3.94
+  },
+  {
+    "slug": "blackfish",
+    "title": "Blackfish",
+    "url": "https://letterboxd.com/film/blackfish/",
+    "film_id": "118532",
+    "average_rating": 4.01
+  },
+  {
+    "slug": "hearts-of-darkness-a-filmmakers-apocalypse",
+    "title": "Hearts of Darkness: A Filmmaker's Apocalypse",
+    "url": "https://letterboxd.com/film/hearts-of-darkness-a-filmmakers-apocalypse/",
+    "film_id": "49267",
+    "average_rating": 4.21
+  },
+  {
+    "slug": "the-tinder-swindler",
+    "title": "The Tinder Swindler",
+    "url": "https://letterboxd.com/film/the-tinder-swindler/",
+    "film_id": "829061",
+    "average_rating": 3.12
+  },
+  {
+    "slug": "jackass-3d",
+    "title": "Jackass 3D",
+    "url": "https://letterboxd.com/film/jackass-3d/",
+    "film_id": "41675",
+    "average_rating": 3.45
+  },
+  {
+    "slug": "american-movie",
+    "title": "American Movie",
+    "url": "https://letterboxd.com/film/american-movie/",
+    "film_id": "43236",
+    "average_rating": 4.2
+  },
+  {
+    "slug": "friends-the-reunion",
+    "title": "Friends: The Reunion",
+    "url": "https://letterboxd.com/film/friends-the-reunion/",
+    "film_id": "615365",
+    "average_rating": 3.66
+  },
+  {
+    "slug": "minding-the-gap",
+    "title": "Minding the Gap",
+    "url": "https://letterboxd.com/film/minding-the-gap/",
+    "film_id": "420456",
+    "average_rating": 4.32
+  },
+  {
+    "slug": "hoop-dreams",
+    "title": "Hoop Dreams",
+    "url": "https://letterboxd.com/film/hoop-dreams/",
+    "film_id": "43209",
+    "average_rating": 4.43
+  },
+  {
+    "slug": "summer-of-soul-or-when-the-revolution-could",
+    "title": "Summer of Soul (...Or, When the Revolution Could Not Be Televised)",
+    "url": "https://letterboxd.com/film/summer-of-soul-or-when-the-revolution-could/",
+    "film_id": "695488",
+    "average_rating": 4.19
+  },
+  {
+    "slug": "super-size-me",
+    "title": "Super Size Me",
+    "url": "https://letterboxd.com/film/super-size-me/",
+    "film_id": "47223",
+    "average_rating": 3.06
+  },
+  {
+    "slug": "nathan-for-you-finding-frances",
+    "title": "Nathan for You: Finding Frances",
+    "url": "https://letterboxd.com/film/nathan-for-you-finding-frances/",
+    "film_id": "416786",
+    "average_rating": 4.51
+  },
+  {
+    "slug": "one-direction-this-is-us",
+    "title": "One Direction: This Is Us",
+    "url": "https://letterboxd.com/film/one-direction-this-is-us/",
+    "film_id": "121981",
+    "average_rating": 4.33
+  },
+  {
+    "slug": "waltz-with-bashir",
+    "title": "Waltz with Bashir",
+    "url": "https://letterboxd.com/film/waltz-with-bashir/",
+    "film_id": "47539",
+    "average_rating": 4.0
+  },
+  {
+    "slug": "the-last-waltz",
+    "title": "The Last Waltz",
+    "url": "https://letterboxd.com/film/the-last-waltz/",
+    "film_id": "43449",
+    "average_rating": 4.27
+  },
+  {
+    "slug": "jodorowskys-dune",
+    "title": "Jodorowsky's Dune",
+    "url": "https://letterboxd.com/film/jodorowskys-dune/",
+    "film_id": "137932",
+    "average_rating": 3.98
+  },
+  {
+    "slug": "searching-for-sugar-man",
+    "title": "Searching for Sugar Man",
+    "url": "https://letterboxd.com/film/searching-for-sugar-man/",
+    "film_id": "70751",
+    "average_rating": 4.15
+  },
+  {
+    "slug": "crumb",
+    "title": "Crumb",
+    "url": "https://letterboxd.com/film/crumb/",
+    "film_id": "35224",
+    "average_rating": 4.19
+  },
+  {
+    "slug": "faces-places",
+    "title": "Faces Places",
+    "url": "https://letterboxd.com/film/faces-places/",
+    "film_id": "384092",
+    "average_rating": 4.15
+  },
+  {
+    "slug": "shoah",
+    "title": "Shoah",
+    "url": "https://letterboxd.com/film/shoah/",
+    "film_id": "23019",
+    "average_rating": 4.53
+  },
+  {
+    "slug": "the-velvet-underground-2021",
+    "title": "The Velvet Underground",
+    "url": "https://letterboxd.com/film/the-velvet-underground-2021/",
+    "film_id": "472797",
+    "average_rating": 3.93
+  },
+  {
+    "slug": "the-thin-blue-line",
+    "title": "The Thin Blue Line",
+    "url": "https://letterboxd.com/film/the-thin-blue-line/",
+    "film_id": "43200",
+    "average_rating": 4.06
+  },
+  {
+    "slug": "baraka",
+    "title": "Baraka",
+    "url": "https://letterboxd.com/film/baraka/",
+    "film_id": "43416",
+    "average_rating": 4.34
+  },
+  {
+    "slug": "hannah-montana-20th-anniversary-special",
+    "title": "Hannah Montana 20th Anniversary Special",
+    "url": "https://letterboxd.com/film/hannah-montana-20th-anniversary-special/",
+    "film_id": "1502860",
+    "average_rating": 3.34
+  },
+  {
+    "slug": "the-beaches-of-agnes",
+    "title": "The Beaches of Agnès",
+    "url": "https://letterboxd.com/film/the-beaches-of-agnes/",
+    "film_id": "25743",
+    "average_rating": 4.34
+  }
+]

@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp build folders
+_rapor_build/
+_tmp_document.xml
+
+# OS files
+.DS_Store
+Thumbs.db

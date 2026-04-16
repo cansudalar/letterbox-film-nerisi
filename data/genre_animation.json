@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "spider-man-into-the-spider-verse",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "url": "https://letterboxd.com/film/spider-man-into-the-spider-verse/",
+    "film_id": "251943",
+    "average_rating": 4.39
+  },
+  {
+    "slug": "spirited-away",
+    "title": "Spirited Away",
+    "url": "https://letterboxd.com/film/spirited-away/",
+    "film_id": "51921",
+    "average_rating": 4.44
+  },
+  {
+    "slug": "spider-man-across-the-spider-verse",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "url": "https://letterboxd.com/film/spider-man-across-the-spider-verse/",
+    "film_id": "497631",
+    "average_rating": 4.4
+  },
+  {
+    "slug": "ratatouille",
+    "title": "Ratatouille",
+    "url": "https://letterboxd.com/film/ratatouille/",
+    "film_id": "50558",
+    "average_rating": 4.23
+  },
+  {
+    "slug": "fantastic-mr-fox",
+    "title": "Fantastic Mr. Fox",
+    "url": "https://letterboxd.com/film/fantastic-mr-fox/",
+    "film_id": "46344",
+    "average_rating": 4.3
+  },
+  {
+    "slug": "coraline",
+    "title": "Coraline",
+    "url": "https://letterboxd.com/film/coraline/",
+    "film_id": "42779",
+    "average_rating": 4.19
+  },
+  {
+    "slug": "inside-out-2-2024",
+    "title": "Inside Out 2",
+    "url": "https://letterboxd.com/film/inside-out-2-2024/",
+    "film_id": "921578",
+    "average_rating": 3.54
+  },
+  {
+    "slug": "coco-2017",
+    "title": "Coco",
+    "url": "https://letterboxd.com/film/coco-2017/",
+    "film_id": "285509",
+    "average_rating": 4.13
+  },
+  {
+    "slug": "inside-out-2015",
+    "title": "Inside Out",
+    "url": "https://letterboxd.com/film/inside-out-2015/",
+    "film_id": "113284",
+    "average_rating": 3.83
+  },
+  {
+    "slug": "howls-moving-castle",
+    "title": "Howl's Moving Castle",
+    "url": "https://letterboxd.com/film/howls-moving-castle/",
+    "film_id": "49062",
+    "average_rating": 4.36
+  },
+  {
+    "slug": "up",
+    "title": "Up",
+    "url": "https://letterboxd.com/film/up/",
+    "film_id": "43302",
+    "average_rating": 4.1
+  },
+  {
+    "slug": "walle",
+    "title": "WALL·E",
+    "url": "https://letterboxd.com/film/walle/",
+    "film_id": "45994",
+    "average_rating": 4.24
+  },
+  {
+    "slug": "shrek",
+    "title": "Shrek",
+    "url": "https://letterboxd.com/film/shrek/",
+    "film_id": "51344",
+    "average_rating": 4.12
+  },
+  {
+    "slug": "soul-2020",
+    "title": "Soul",
+    "url": "https://letterboxd.com/film/soul-2020/",
+    "film_id": "438511",
+    "average_rating": 3.94
+  },
+  {
+    "slug": "my-neighbor-totoro",
+    "title": "My Neighbor Totoro",
+    "url": "https://letterboxd.com/film/my-neighbor-totoro/",
+    "film_id": "47756",
+    "average_rating": 4.19
+  },
+  {
+    "slug": "tangled-2010",
+    "title": "Tangled",
+    "url": "https://letterboxd.com/film/tangled-2010/",
+    "film_id": "25859",
+    "average_rating": 4.04
+  },
+  {
+    "slug": "kpop-demon-hunters",
+    "title": "KPop Demon Hunters",
+    "url": "https://letterboxd.com/film/kpop-demon-hunters/",
+    "film_id": "720953",
+    "average_rating": 3.55
+  },
+  {
+    "slug": "toy-story",
+    "title": "Toy Story",
+    "url": "https://letterboxd.com/film/toy-story/",
+    "film_id": "51290",
+    "average_rating": 4.11
+  },
+  {
+    "slug": "the-incredibles",
+    "title": "The Incredibles",
+    "url": "https://letterboxd.com/film/the-incredibles/",
+    "film_id": "46806",
+    "average_rating": 4.07
+  },
+  {
+    "slug": "monsters-inc",
+    "title": "Monsters, Inc.",
+    "url": "https://letterboxd.com/film/monsters-inc/",
+    "film_id": "51535",
+    "average_rating": 4.08
+  },
+  {
+    "slug": "finding-nemo",
+    "title": "Finding Nemo",
+    "url": "https://letterboxd.com/film/finding-nemo/",
+    "film_id": "2705",
+    "average_rating": 4.03
+  },
+  {
+    "slug": "zootopia-2",
+    "title": "Zootopia 2",
+    "url": "https://letterboxd.com/film/zootopia-2/",
+    "film_id": "977342",
+    "average_rating": 3.7
+  },
+  {
+    "slug": "princess-mononoke",
+    "title": "Princess Mononoke",
+    "url": "https://letterboxd.com/film/princess-mononoke/",
+    "film_id": "51922",
+    "average_rating": 4.39
+  },
+  {
+    "slug": "perfect-blue",
+    "title": "Perfect Blue",
+    "url": "https://letterboxd.com/film/perfect-blue/",
+    "film_id": "46175",
+    "average_rating": 4.38
+  },
+  {
+    "slug": "puss-in-boots-the-last-wish",
+    "title": "Puss in Boots: The Last Wish",
+    "url": "https://letterboxd.com/film/puss-in-boots-the-last-wish/",
+    "film_id": "242285",
+    "average_rating": 4.13
+  },
+  {
+    "slug": "the-nightmare-before-christmas",
+    "title": "The Nightmare Before Christmas",
+    "url": "https://letterboxd.com/film/the-nightmare-before-christmas/",
+    "film_id": "47119",
+    "average_rating": 3.97
+  },
+  {
+    "slug": "shrek-2",
+    "title": "Shrek 2",
+    "url": "https://letterboxd.com/film/shrek-2/",
+    "film_id": "51343",
+    "average_rating": 4.12
+  },
+  {
+    "slug": "corpse-bride",
+    "title": "Corpse Bride",
+    "url": "https://letterboxd.com/film/corpse-bride/",
+    "film_id": "49568",
+    "average_rating": 3.91
+  },
+  {
+    "slug": "the-lion-king",
+    "title": "The Lion King",
+    "url": "https://letterboxd.com/film/the-lion-king/",
+    "film_id": "47677",
+    "average_rating": 4.23
+  },
+  {
+    "slug": "zootopia",
+    "title": "Zootopia",
+    "url": "https://letterboxd.com/film/zootopia/",
+    "film_id": "192410",
+    "average_rating": 3.76
+  },
+  {
+    "slug": "how-to-train-your-dragon",
+    "title": "How to Train Your Dragon",
+    "url": "https://letterboxd.com/film/how-to-train-your-dragon/",
+    "film_id": "46460",
+    "average_rating": 4.14
+  },
+  {
+    "slug": "the-wild-robot",
+    "title": "The Wild Robot",
+    "url": "https://letterboxd.com/film/the-wild-robot/",
+    "film_id": "1071196",
+    "average_rating": 4.21
+  },
+  {
+    "slug": "the-super-mario-bros-movie",
+    "title": "The Super Mario Bros. Movie",
+    "url": "https://letterboxd.com/film/the-super-mario-bros-movie/",
+    "film_id": "432302",
+    "average_rating": 3.21
+  },
+  {
+    "slug": "the-boy-and-the-heron",
+    "title": "The Boy and the Heron",
+    "url": "https://letterboxd.com/film/the-boy-and-the-heron/",
+    "film_id": "438692",
+    "average_rating": 3.91
+  },
+  {
+    "slug": "grave-of-the-fireflies",
+    "title": "Grave of the Fireflies",
+    "url": "https://letterboxd.com/film/grave-of-the-fireflies/",
+    "film_id": "44558",
+    "average_rating": 4.48
+  },
+  {
+    "slug": "cars",
+    "title": "Cars",
+    "url": "https://letterboxd.com/film/cars/",
+    "film_id": "51233",
+    "average_rating": 3.9
+  },
+  {
+    "slug": "your-name",
+    "title": "Your Name.",
+    "url": "https://letterboxd.com/film/your-name/",
+    "film_id": "307684",
+    "average_rating": 4.23
+  },
+  {
+    "slug": "flow-2024",
+    "title": "Flow",
+    "url": "https://letterboxd.com/film/flow-2024/",
+    "film_id": "739451",
+    "average_rating": 4.09
+  },
+  {
+    "slug": "isle-of-dogs-2018",
+    "title": "Isle of Dogs",
+    "url": "https://letterboxd.com/film/isle-of-dogs-2018/",
+    "film_id": "333448",
+    "average_rating": 4.06
+  },
+  {
+    "slug": "frozen-2013",
+    "title": "Frozen",
+    "url": "https://letterboxd.com/film/frozen-2013/",
+    "film_id": "87948",
+    "average_rating": 3.5
+  },
+  {
+    "slug": "moana-2016",
+    "title": "Moana",
+    "url": "https://letterboxd.com/film/moana-2016/",
+    "film_id": "201909",
+    "average_rating": 3.72
+  },
+  {
+    "slug": "ponyo",
+    "title": "Ponyo",
+    "url": "https://letterboxd.com/film/ponyo/",
+    "film_id": "44594",
+    "average_rating": 4.12
+  },
+  {
+    "slug": "encanto",
+    "title": "Encanto",
+    "url": "https://letterboxd.com/film/encanto/",
+    "film_id": "496592",
+    "average_rating": 3.48
+  },
+  {
+    "slug": "big-hero-6",
+    "title": "Big Hero 6",
+    "url": "https://letterboxd.com/film/big-hero-6/",
+    "film_id": "129662",
+    "average_rating": 3.84
+  },
+  {
+    "slug": "toy-story-3",
+    "title": "Toy Story 3",
+    "url": "https://letterboxd.com/film/toy-story-3/",
+    "film_id": "46458",
+    "average_rating": 4.01
+  },
+  {
+    "slug": "kung-fu-panda",
+    "title": "Kung Fu Panda",
+    "url": "https://letterboxd.com/film/kung-fu-panda/",
+    "film_id": "47098",
+    "average_rating": 3.92
+  },
+  {
+    "slug": "luca-2021",
+    "title": "Luca",
+    "url": "https://letterboxd.com/film/luca-2021/",
+    "film_id": "438722",
+    "average_rating": 3.68
+  },
+  {
+    "slug": "kikis-delivery-service",
+    "title": "Kiki's Delivery Service",
+    "url": "https://letterboxd.com/film/kikis-delivery-service/",
+    "film_id": "41360",
+    "average_rating": 4.14
+  },
+  {
+    "slug": "toy-story-2",
+    "title": "Toy Story 2",
+    "url": "https://letterboxd.com/film/toy-story-2/",
+    "film_id": "51289",
+    "average_rating": 3.92
+  },
+  {
+    "slug": "the-lego-movie",
+    "title": "The Lego Movie",
+    "url": "https://letterboxd.com/film/the-lego-movie/",
+    "film_id": "105188",
+    "average_rating": 3.84
+  },
+  {
+    "slug": "incredibles-2",
+    "title": "Incredibles 2",
+    "url": "https://letterboxd.com/film/incredibles-2/",
+    "film_id": "184061",
+    "average_rating": 3.43
+  },
+  {
+    "slug": "mulan",
+    "title": "Mulan",
+    "url": "https://letterboxd.com/film/mulan/",
+    "film_id": "46001",
+    "average_rating": 4.16
+  },
+  {
+    "slug": "turning-red",
+    "title": "Turning Red",
+    "url": "https://letterboxd.com/film/turning-red/",
+    "film_id": "438727",
+    "average_rating": 3.39
+  },
+  {
+    "slug": "akira",
+    "title": "Akira",
+    "url": "https://letterboxd.com/film/akira/",
+    "film_id": "51902",
+    "average_rating": 4.28
+  },
+  {
+    "slug": "brave-2012",
+    "title": "Brave",
+    "url": "https://letterboxd.com/film/brave-2012/",
+    "film_id": "4586",
+    "average_rating": 3.47
+  },
+  {
+    "slug": "the-lego-batman-movie",
+    "title": "The Lego Batman Movie",
+    "url": "https://letterboxd.com/film/the-lego-batman-movie/",
+    "film_id": "251937",
+    "average_rating": 3.96
+  },
+  {
+    "slug": "elemental-2023",
+    "title": "Elemental",
+    "url": "https://letterboxd.com/film/elemental-2023/",
+    "film_id": "878854",
+    "average_rating": 3.34
+  },
+  {
+    "slug": "toy-story-4",
+    "title": "Toy Story 4",
+    "url": "https://letterboxd.com/film/toy-story-4/",
+    "film_id": "228628",
+    "average_rating": 3.31
+  },
+  {
+    "slug": "lilo-stitch",
+    "title": "Lilo & Stitch",
+    "url": "https://letterboxd.com/film/lilo-stitch/",
+    "film_id": "45204",
+    "average_rating": 4.06
+  },
+  {
+    "slug": "megamind",
+    "title": "Megamind",
+    "url": "https://letterboxd.com/film/megamind/",
+    "film_id": "26476",
+    "average_rating": 3.76
+  },
+  {
+    "slug": "wreck-it-ralph",
+    "title": "Wreck-It Ralph",
+    "url": "https://letterboxd.com/film/wreck-it-ralph/",
+    "film_id": "69154",
+    "average_rating": 3.61
+  },
+  {
+    "slug": "despicable-me",
+    "title": "Despicable Me",
+    "url": "https://letterboxd.com/film/despicable-me/",
+    "film_id": "39067",
+    "average_rating": 3.64
+  },
+  {
+    "slug": "madagascar",
+    "title": "Madagascar",
+    "url": "https://letterboxd.com/film/madagascar/",
+    "film_id": "51207",
+    "average_rating": 3.61
+  },
+  {
+    "slug": "the-princess-and-the-frog",
+    "title": "The Princess and the Frog",
+    "url": "https://letterboxd.com/film/the-princess-and-the-frog/",
+    "film_id": "46453",
+    "average_rating": 3.97
+  },
+  {
+    "slug": "paprika-2006",
+    "title": "Paprika",
+    "url": "https://letterboxd.com/film/paprika-2006/",
+    "film_id": "49023",
+    "average_rating": 4.1
+  },
+  {
+    "slug": "aladdin",
+    "title": "Aladdin",
+    "url": "https://letterboxd.com/film/aladdin/",
+    "film_id": "51340",
+    "average_rating": 3.9
+  },
+  {
+    "slug": "monsters-university",
+    "title": "Monsters University",
+    "url": "https://letterboxd.com/film/monsters-university/",
+    "film_id": "4553",
+    "average_rating": 3.5
+  },
+  {
+    "slug": "ice-age",
+    "title": "Ice Age",
+    "url": "https://letterboxd.com/film/ice-age/",
+    "film_id": "51670",
+    "average_rating": 3.6
+  },
+  {
+    "slug": "a-silent-voice-the-movie",
+    "title": "A Silent Voice: The Movie",
+    "url": "https://letterboxd.com/film/a-silent-voice-the-movie/",
+    "film_id": "313343",
+    "average_rating": 4.21
+  },
+  {
+    "slug": "the-emperors-new-groove",
+    "title": "The Emperor's New Groove",
+    "url": "https://letterboxd.com/film/the-emperors-new-groove/",
+    "film_id": "45065",
+    "average_rating": 3.93
+  },
+  {
+    "slug": "finding-dory",
+    "title": "Finding Dory",
+    "url": "https://letterboxd.com/film/finding-dory/",
+    "film_id": "99402",
+    "average_rating": 3.27
+  },
+  {
+    "slug": "how-to-train-your-dragon-2",
+    "title": "How to Train Your Dragon 2",
+    "url": "https://letterboxd.com/film/how-to-train-your-dragon-2/",
+    "film_id": "69142",
+    "average_rating": 3.85
+  }
+]

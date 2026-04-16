@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "interstellar",
+    "title": "Interstellar",
+    "url": "https://letterboxd.com/film/interstellar/",
+    "film_id": "117621",
+    "average_rating": 4.44
+  },
+  {
+    "slug": "everything-everywhere-all-at-once",
+    "title": "Everything Everywhere All at Once",
+    "url": "https://letterboxd.com/film/everything-everywhere-all-at-once/",
+    "film_id": "474474",
+    "average_rating": 4.25
+  },
+  {
+    "slug": "eternal-sunshine-of-the-spotless-mind",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "url": "https://letterboxd.com/film/eternal-sunshine-of-the-spotless-mind/",
+    "film_id": "2683",
+    "average_rating": 4.24
+  },
+  {
+    "slug": "the-substance",
+    "title": "The Substance",
+    "url": "https://letterboxd.com/film/the-substance/",
+    "film_id": "838140",
+    "average_rating": 3.73
+  },
+  {
+    "slug": "dune-2021",
+    "title": "Dune",
+    "url": "https://letterboxd.com/film/dune-2021/",
+    "film_id": "371378",
+    "average_rating": 3.89
+  },
+  {
+    "slug": "spider-man-into-the-spider-verse",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "url": "https://letterboxd.com/film/spider-man-into-the-spider-verse/",
+    "film_id": "251943",
+    "average_rating": 4.39
+  },
+  {
+    "slug": "inception",
+    "title": "Inception",
+    "url": "https://letterboxd.com/film/inception/",
+    "film_id": "34722",
+    "average_rating": 4.23
+  },
+  {
+    "slug": "dune-part-two",
+    "title": "Dune: Part Two",
+    "url": "https://letterboxd.com/film/dune-part-two/",
+    "film_id": "617443",
+    "average_rating": 4.38
+  },
+  {
+    "slug": "spider-man-across-the-spider-verse",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "url": "https://letterboxd.com/film/spider-man-across-the-spider-verse/",
+    "film_id": "497631",
+    "average_rating": 4.4
+  },
+  {
+    "slug": "superman-2025",
+    "title": "Superman",
+    "url": "https://letterboxd.com/film/superman-2025/",
+    "film_id": "957050",
+    "average_rating": 3.84
+  },
+  {
+    "slug": "poor-things-2023",
+    "title": "Poor Things",
+    "url": "https://letterboxd.com/film/poor-things-2023/",
+    "film_id": "710352",
+    "average_rating": 3.93
+  },
+  {
+    "slug": "frankenstein-2025",
+    "title": "Frankenstein",
+    "url": "https://letterboxd.com/film/frankenstein-2025/",
+    "film_id": "958100",
+    "average_rating": 3.82
+  },
+  {
+    "slug": "spider-man-no-way-home",
+    "title": "Spider-Man: No Way Home",
+    "url": "https://letterboxd.com/film/spider-man-no-way-home/",
+    "film_id": "560787",
+    "average_rating": 3.83
+  },
+  {
+    "slug": "avengers-infinity-war",
+    "title": "Avengers: Infinity War",
+    "url": "https://letterboxd.com/film/avengers-infinity-war/",
+    "film_id": "226661",
+    "average_rating": 4.04
+  },
+  {
+    "slug": "avengers-endgame",
+    "title": "Avengers: Endgame",
+    "url": "https://letterboxd.com/film/avengers-endgame/",
+    "film_id": "226660",
+    "average_rating": 3.96
+  },
+  {
+    "slug": "the-matrix",
+    "title": "The Matrix",
+    "url": "https://letterboxd.com/film/the-matrix/",
+    "film_id": "51518",
+    "average_rating": 4.18
+  },
+  {
+    "slug": "deadpool-wolverine",
+    "title": "Deadpool & Wolverine",
+    "url": "https://letterboxd.com/film/deadpool-wolverine/",
+    "film_id": "462870",
+    "average_rating": 3.44
+  },
+  {
+    "slug": "the-hunger-games",
+    "title": "The Hunger Games",
+    "url": "https://letterboxd.com/film/the-hunger-games/",
+    "film_id": "59281",
+    "average_rating": 3.8
+  },
+  {
+    "slug": "mickey-17",
+    "title": "Mickey 17",
+    "url": "https://letterboxd.com/film/mickey-17/",
+    "film_id": "620281",
+    "average_rating": 3.56
+  },
+  {
+    "slug": "project-hail-mary",
+    "title": "Project Hail Mary",
+    "url": "https://letterboxd.com/film/project-hail-mary/",
+    "film_id": "611288",
+    "average_rating": 4.33
+  },
+  {
+    "slug": "her",
+    "title": "Her",
+    "url": "https://letterboxd.com/film/her/",
+    "film_id": "114564",
+    "average_rating": 3.97
+  },
+  {
+    "slug": "back-to-the-future",
+    "title": "Back to the Future",
+    "url": "https://letterboxd.com/film/back-to-the-future/",
+    "film_id": "51945",
+    "average_rating": 4.21
+  },
+  {
+    "slug": "arrival-2016",
+    "title": "Arrival",
+    "url": "https://letterboxd.com/film/arrival-2016/",
+    "film_id": "257426",
+    "average_rating": 4.14
+  },
+  {
+    "slug": "avatar",
+    "title": "Avatar",
+    "url": "https://letterboxd.com/film/avatar/",
+    "film_id": "39304",
+    "average_rating": 3.74
+  },
+  {
+    "slug": "guardians-of-the-galaxy",
+    "title": "Guardians of the Galaxy",
+    "url": "https://letterboxd.com/film/guardians-of-the-galaxy/",
+    "film_id": "93676",
+    "average_rating": 3.83
+  },
+  {
+    "slug": "avatar-the-way-of-water",
+    "title": "Avatar: The Way of Water",
+    "url": "https://letterboxd.com/film/avatar-the-way-of-water/",
+    "film_id": "63058",
+    "average_rating": 3.63
+  },
+  {
+    "slug": "star-wars",
+    "title": "Star Wars",
+    "url": "https://letterboxd.com/film/star-wars/",
+    "film_id": "2706",
+    "average_rating": 4.16
+  },
+  {
+    "slug": "blade-runner-2049",
+    "title": "Blade Runner 2049",
+    "url": "https://letterboxd.com/film/blade-runner-2049/",
+    "film_id": "265439",
+    "average_rating": 4.1
+  },
+  {
+    "slug": "bugonia",
+    "title": "Bugonia",
+    "url": "https://letterboxd.com/film/bugonia/",
+    "film_id": "625400",
+    "average_rating": 3.85
+  },
+  {
+    "slug": "the-fantastic-4-first-steps",
+    "title": "The Fantastic 4: First Steps",
+    "url": "https://letterboxd.com/film/the-fantastic-4-first-steps/",
+    "film_id": "543967",
+    "average_rating": 3.35
+  },
+  {
+    "slug": "walle",
+    "title": "WALL·E",
+    "url": "https://letterboxd.com/film/walle/",
+    "film_id": "45994",
+    "average_rating": 4.24
+  },
+  {
+    "slug": "black-panther",
+    "title": "Black Panther",
+    "url": "https://letterboxd.com/film/black-panther/",
+    "film_id": "209383",
+    "average_rating": 3.7
+  },
+  {
+    "slug": "nope",
+    "title": "Nope",
+    "url": "https://letterboxd.com/film/nope/",
+    "film_id": "682547",
+    "average_rating": 3.67
+  },
+  {
+    "slug": "spider-man-homecoming",
+    "title": "Spider-Man: Homecoming",
+    "url": "https://letterboxd.com/film/spider-man-homecoming/",
+    "film_id": "242710",
+    "average_rating": 3.48
+  },
+  {
+    "slug": "spider-man",
+    "title": "Spider-Man",
+    "url": "https://letterboxd.com/film/spider-man/",
+    "film_id": "51561",
+    "average_rating": 3.86
+  },
+  {
+    "slug": "the-avengers-2012",
+    "title": "The Avengers",
+    "url": "https://letterboxd.com/film/the-avengers-2012/",
+    "film_id": "36778",
+    "average_rating": 3.72
+  },
+  {
+    "slug": "mad-max-fury-road",
+    "title": "Mad Max: Fury Road",
+    "url": "https://letterboxd.com/film/mad-max-fury-road/",
+    "film_id": "62780",
+    "average_rating": 4.17
+  },
+  {
+    "slug": "dont-look-up-2021",
+    "title": "Don't Look Up",
+    "url": "https://letterboxd.com/film/dont-look-up-2021/",
+    "film_id": "572255",
+    "average_rating": 3.03
+  },
+  {
+    "slug": "2001-a-space-odyssey",
+    "title": "2001: A Space Odyssey",
+    "url": "https://letterboxd.com/film/2001-a-space-odyssey/",
+    "film_id": "51987",
+    "average_rating": 4.25
+  },
+  {
+    "slug": "guardians-of-the-galaxy-vol-3",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "url": "https://letterboxd.com/film/guardians-of-the-galaxy-vol-3/",
+    "film_id": "379711",
+    "average_rating": 3.97
+  },
+  {
+    "slug": "thunderbolts",
+    "title": "Thunderbolts*",
+    "url": "https://letterboxd.com/film/thunderbolts/",
+    "film_id": "887653",
+    "average_rating": 3.56
+  },
+  {
+    "slug": "star-wars-episode-iii-revenge-of-the-sith",
+    "title": "Star Wars: Episode III – Revenge of the Sith",
+    "url": "https://letterboxd.com/film/star-wars-episode-iii-revenge-of-the-sith/",
+    "film_id": "50709",
+    "average_rating": 4.06
+  },
+  {
+    "slug": "alien",
+    "title": "Alien",
+    "url": "https://letterboxd.com/film/alien/",
+    "film_id": "51714",
+    "average_rating": 4.25
+  },
+  {
+    "slug": "jurassic-park",
+    "title": "Jurassic Park",
+    "url": "https://letterboxd.com/film/jurassic-park/",
+    "film_id": "51733",
+    "average_rating": 4.12
+  },
+  {
+    "slug": "the-empire-strikes-back",
+    "title": "The Empire Strikes Back",
+    "url": "https://letterboxd.com/film/the-empire-strikes-back/",
+    "film_id": "50713",
+    "average_rating": 4.4
+  },
+  {
+    "slug": "the-hunger-games-catching-fire",
+    "title": "The Hunger Games: Catching Fire",
+    "url": "https://letterboxd.com/film/the-hunger-games-catching-fire/",
+    "film_id": "82488",
+    "average_rating": 3.94
+  },
+  {
+    "slug": "iron-man-2008",
+    "title": "Iron Man",
+    "url": "https://letterboxd.com/film/iron-man-2008/",
+    "film_id": "50825",
+    "average_rating": 3.78
+  },
+  {
+    "slug": "spider-man-far-from-home",
+    "title": "Spider-Man: Far From Home",
+    "url": "https://letterboxd.com/film/spider-man-far-from-home/",
+    "film_id": "362977",
+    "average_rating": 3.4
+  },
+  {
+    "slug": "the-prestige",
+    "title": "The Prestige",
+    "url": "https://letterboxd.com/film/the-prestige/",
+    "film_id": "51147",
+    "average_rating": 4.28
+  },
+  {
+    "slug": "spider-man-2",
+    "title": "Spider-Man 2",
+    "url": "https://letterboxd.com/film/spider-man-2/",
+    "film_id": "51560",
+    "average_rating": 3.92
+  },
+  {
+    "slug": "thor-ragnarok",
+    "title": "Thor: Ragnarok",
+    "url": "https://letterboxd.com/film/thor-ragnarok/",
+    "film_id": "209382",
+    "average_rating": 3.7
+  },
+  {
+    "slug": "the-hunger-games-the-ballad-of-songbirds-snakes",
+    "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+    "url": "https://letterboxd.com/film/the-hunger-games-the-ballad-of-songbirds-snakes/",
+    "film_id": "619510",
+    "average_rating": 3.58
+  },
+  {
+    "slug": "captain-america-civil-war",
+    "title": "Captain America: Civil War",
+    "url": "https://letterboxd.com/film/captain-america-civil-war/",
+    "film_id": "194402",
+    "average_rating": 3.65
+  },
+  {
+    "slug": "a-clockwork-orange",
+    "title": "A Clockwork Orange",
+    "url": "https://letterboxd.com/film/a-clockwork-orange/",
+    "film_id": "51867",
+    "average_rating": 4.1
+  },
+  {
+    "slug": "companion-2025",
+    "title": "Companion",
+    "url": "https://letterboxd.com/film/companion-2025/",
+    "film_id": "977172",
+    "average_rating": 3.37
+  },
+  {
+    "slug": "guardians-of-the-galaxy-vol-2",
+    "title": "Guardians of the Galaxy Vol. 2",
+    "url": "https://letterboxd.com/film/guardians-of-the-galaxy-vol-2/",
+    "film_id": "209322",
+    "average_rating": 3.58
+  },
+  {
+    "slug": "tenet",
+    "title": "Tenet",
+    "url": "https://letterboxd.com/film/tenet/",
+    "film_id": "506032",
+    "average_rating": 3.44
+  },
+  {
+    "slug": "a-quiet-place-2018",
+    "title": "A Quiet Place",
+    "url": "https://letterboxd.com/film/a-quiet-place-2018/",
+    "film_id": "379687",
+    "average_rating": 3.64
+  },
+  {
+    "slug": "blade-runner",
+    "title": "Blade Runner",
+    "url": "https://letterboxd.com/film/blade-runner/",
+    "film_id": "51972",
+    "average_rating": 4.1
+  },
+  {
+    "slug": "captain-america-the-winter-soldier",
+    "title": "Captain America: The Winter Soldier",
+    "url": "https://letterboxd.com/film/captain-america-the-winter-soldier/",
+    "film_id": "81909",
+    "average_rating": 3.76
+  },
+  {
+    "slug": "avatar-fire-and-ash",
+    "title": "Avatar: Fire and Ash",
+    "url": "https://letterboxd.com/film/avatar-fire-and-ash/",
+    "film_id": "70007",
+    "average_rating": 3.56
+  },
+  {
+    "slug": "the-amazing-spider-man",
+    "title": "The Amazing Spider-Man",
+    "url": "https://letterboxd.com/film/the-amazing-spider-man/",
+    "film_id": "50677",
+    "average_rating": 3.53
+  },
+  {
+    "slug": "star-wars-episode-i-the-phantom-menace",
+    "title": "Star Wars: Episode I – The Phantom Menace",
+    "url": "https://letterboxd.com/film/star-wars-episode-i-the-phantom-menace/",
+    "film_id": "50711",
+    "average_rating": 3.12
+  },
+  {
+    "slug": "the-thing",
+    "title": "The Thing",
+    "url": "https://letterboxd.com/film/the-thing/",
+    "film_id": "51155",
+    "average_rating": 4.35
+  },
+  {
+    "slug": "the-wild-robot",
+    "title": "The Wild Robot",
+    "url": "https://letterboxd.com/film/the-wild-robot/",
+    "film_id": "1071196",
+    "average_rating": 4.21
+  },
+  {
+    "slug": "return-of-the-jedi",
+    "title": "Return of the Jedi",
+    "url": "https://letterboxd.com/film/return-of-the-jedi/",
+    "film_id": "50712",
+    "average_rating": 4.09
+  },
+  {
+    "slug": "avengers-age-of-ultron",
+    "title": "Avengers: Age of Ultron",
+    "url": "https://letterboxd.com/film/avengers-age-of-ultron/",
+    "film_id": "81605",
+    "average_rating": 3.25
+  },
+  {
+    "slug": "28-days-later",
+    "title": "28 Days Later",
+    "url": "https://letterboxd.com/film/28-days-later/",
+    "film_id": "51881",
+    "average_rating": 3.72
+  },
+  {
+    "slug": "28-years-later",
+    "title": "28 Years Later",
+    "url": "https://letterboxd.com/film/28-years-later/",
+    "film_id": "992786",
+    "average_rating": 3.44
+  },
+  {
+    "slug": "the-martian",
+    "title": "The Martian",
+    "url": "https://letterboxd.com/film/the-martian/",
+    "film_id": "211511",
+    "average_rating": 3.8
+  },
+  {
+    "slug": "star-wars-the-force-awakens",
+    "title": "Star Wars: The Force Awakens",
+    "url": "https://letterboxd.com/film/star-wars-the-force-awakens/",
+    "film_id": "107418",
+    "average_rating": 3.24
+  },
+  {
+    "slug": "captain-america-the-first-avenger",
+    "title": "Captain America: The First Avenger",
+    "url": "https://letterboxd.com/film/captain-america-the-first-avenger/",
+    "film_id": "50809",
+    "average_rating": 3.34
+  }
+]

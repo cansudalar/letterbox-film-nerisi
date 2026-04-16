@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "la-la-land",
+    "title": "La La Land",
+    "url": "https://letterboxd.com/film/la-la-land/",
+    "film_id": "240344",
+    "average_rating": 4.12
+  },
+  {
+    "slug": "eternal-sunshine-of-the-spotless-mind",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "url": "https://letterboxd.com/film/eternal-sunshine-of-the-spotless-mind/",
+    "film_id": "2683",
+    "average_rating": 4.24
+  },
+  {
+    "slug": "10-things-i-hate-about-you",
+    "title": "10 Things I Hate About You",
+    "url": "https://letterboxd.com/film/10-things-i-hate-about-you/",
+    "film_id": "49047",
+    "average_rating": 4.05
+  },
+  {
+    "slug": "forrest-gump",
+    "title": "Forrest Gump",
+    "url": "https://letterboxd.com/film/forrest-gump/",
+    "film_id": "2704",
+    "average_rating": 4.17
+  },
+  {
+    "slug": "challengers",
+    "title": "Challengers",
+    "url": "https://letterboxd.com/film/challengers/",
+    "film_id": "842301",
+    "average_rating": 3.83
+  },
+  {
+    "slug": "500-days-of-summer",
+    "title": "(500) Days of Summer",
+    "url": "https://letterboxd.com/film/500-days-of-summer/",
+    "film_id": "39350",
+    "average_rating": 3.65
+  },
+  {
+    "slug": "call-me-by-your-name",
+    "title": "Call Me by Your Name",
+    "url": "https://letterboxd.com/film/call-me-by-your-name/",
+    "film_id": "333029",
+    "average_rating": 3.85
+  },
+  {
+    "slug": "little-women-2019",
+    "title": "Little Women",
+    "url": "https://letterboxd.com/film/little-women-2019/",
+    "film_id": "259441",
+    "average_rating": 4.18
+  },
+  {
+    "slug": "poor-things-2023",
+    "title": "Poor Things",
+    "url": "https://letterboxd.com/film/poor-things-2023/",
+    "film_id": "710352",
+    "average_rating": 3.93
+  },
+  {
+    "slug": "wicked-2024",
+    "title": "Wicked",
+    "url": "https://letterboxd.com/film/wicked-2024/",
+    "film_id": "337036",
+    "average_rating": 3.78
+  },
+  {
+    "slug": "anora",
+    "title": "Anora",
+    "url": "https://letterboxd.com/film/anora/",
+    "film_id": "959540",
+    "average_rating": 3.79
+  },
+  {
+    "slug": "titanic-1997",
+    "title": "Titanic",
+    "url": "https://letterboxd.com/film/titanic-1997/",
+    "film_id": "51524",
+    "average_rating": 3.83
+  },
+  {
+    "slug": "scott-pilgrim-vs-the-world",
+    "title": "Scott Pilgrim vs. the World",
+    "url": "https://letterboxd.com/film/scott-pilgrim-vs-the-world/",
+    "film_id": "37833",
+    "average_rating": 3.88
+  },
+  {
+    "slug": "the-notebook",
+    "title": "The Notebook",
+    "url": "https://letterboxd.com/film/the-notebook/",
+    "film_id": "45667",
+    "average_rating": 3.87
+  },
+  {
+    "slug": "her",
+    "title": "Her",
+    "url": "https://letterboxd.com/film/her/",
+    "film_id": "114564",
+    "average_rating": 3.97
+  },
+  {
+    "slug": "pride-prejudice",
+    "title": "Pride & Prejudice",
+    "url": "https://letterboxd.com/film/pride-prejudice/",
+    "film_id": "49390",
+    "average_rating": 4.14
+  },
+  {
+    "slug": "past-lives",
+    "title": "Past Lives",
+    "url": "https://letterboxd.com/film/past-lives/",
+    "film_id": "591053",
+    "average_rating": 4.16
+  },
+  {
+    "slug": "how-to-lose-a-guy-in-10-days",
+    "title": "How to Lose a Guy in 10 Days",
+    "url": "https://letterboxd.com/film/how-to-lose-a-guy-in-10-days/",
+    "film_id": "46715",
+    "average_rating": 3.79
+  },
+  {
+    "slug": "hamnet",
+    "title": "Hamnet",
+    "url": "https://letterboxd.com/film/hamnet/",
+    "film_id": "772232",
+    "average_rating": 4.19
+  },
+  {
+    "slug": "twilight-2008",
+    "title": "Twilight",
+    "url": "https://letterboxd.com/film/twilight-2008/",
+    "film_id": "47469",
+    "average_rating": 3.08
+  },
+  {
+    "slug": "mamma-mia",
+    "title": "Mamma Mia!",
+    "url": "https://letterboxd.com/film/mamma-mia/",
+    "film_id": "45120",
+    "average_rating": 3.85
+  },
+  {
+    "slug": "before-sunrise",
+    "title": "Before Sunrise",
+    "url": "https://letterboxd.com/film/before-sunrise/",
+    "film_id": "51974",
+    "average_rating": 4.3
+  },
+  {
+    "slug": "brokeback-mountain",
+    "title": "Brokeback Mountain",
+    "url": "https://letterboxd.com/film/brokeback-mountain/",
+    "film_id": "51909",
+    "average_rating": 4.15
+  },
+  {
+    "slug": "lost-in-translation",
+    "title": "Lost in Translation",
+    "url": "https://letterboxd.com/film/lost-in-translation/",
+    "film_id": "51898",
+    "average_rating": 3.76
+  },
+  {
+    "slug": "anyone-but-you",
+    "title": "Anyone But You",
+    "url": "https://letterboxd.com/film/anyone-but-you/",
+    "film_id": "966990",
+    "average_rating": 2.82
+  },
+  {
+    "slug": "amelie",
+    "title": "Amélie",
+    "url": "https://letterboxd.com/film/amelie/",
+    "film_id": "51858",
+    "average_rating": 4.19
+  },
+  {
+    "slug": "clueless",
+    "title": "Clueless",
+    "url": "https://letterboxd.com/film/clueless/",
+    "film_id": "46998",
+    "average_rating": 3.69
+  },
+  {
+    "slug": "portrait-of-a-lady-on-fire",
+    "title": "Portrait of a Lady on Fire",
+    "url": "https://letterboxd.com/film/portrait-of-a-lady-on-fire/",
+    "film_id": "460830",
+    "average_rating": 4.42
+  },
+  {
+    "slug": "about-time",
+    "title": "About Time",
+    "url": "https://letterboxd.com/film/about-time/",
+    "film_id": "96557",
+    "average_rating": 4.07
+  },
+  {
+    "slug": "shrek-2",
+    "title": "Shrek 2",
+    "url": "https://letterboxd.com/film/shrek-2/",
+    "film_id": "51343",
+    "average_rating": 4.12
+  },
+  {
+    "slug": "the-virgin-suicides",
+    "title": "The Virgin Suicides",
+    "url": "https://letterboxd.com/film/the-virgin-suicides/",
+    "film_id": "51024",
+    "average_rating": 3.85
+  },
+  {
+    "slug": "bones-and-all",
+    "title": "Bones and All",
+    "url": "https://letterboxd.com/film/bones-and-all/",
+    "film_id": "709299",
+    "average_rating": 3.74
+  },
+  {
+    "slug": "corpse-bride",
+    "title": "Corpse Bride",
+    "url": "https://letterboxd.com/film/corpse-bride/",
+    "film_id": "49568",
+    "average_rating": 3.91
+  },
+  {
+    "slug": "juno",
+    "title": "Juno",
+    "url": "https://letterboxd.com/film/juno/",
+    "film_id": "48051",
+    "average_rating": 3.75
+  },
+  {
+    "slug": "edward-scissorhands",
+    "title": "Edward Scissorhands",
+    "url": "https://letterboxd.com/film/edward-scissorhands/",
+    "film_id": "51889",
+    "average_rating": 3.9
+  },
+  {
+    "slug": "materialists",
+    "title": "Materialists",
+    "url": "https://letterboxd.com/film/materialists/",
+    "film_id": "1024562",
+    "average_rating": 2.9
+  },
+  {
+    "slug": "13-going-on-30-3",
+    "title": "13 Going on 30",
+    "url": "https://letterboxd.com/film/13-going-on-30-3/",
+    "film_id": "46551",
+    "average_rating": 3.64
+  },
+  {
+    "slug": "when-harry-met-sally",
+    "title": "When Harry Met Sally...",
+    "url": "https://letterboxd.com/film/when-harry-met-sally/",
+    "film_id": "51485",
+    "average_rating": 4.07
+  },
+  {
+    "slug": "priscilla",
+    "title": "Priscilla",
+    "url": "https://letterboxd.com/film/priscilla/",
+    "film_id": "919121",
+    "average_rating": 3.52
+  },
+  {
+    "slug": "notting-hill",
+    "title": "Notting Hill",
+    "url": "https://letterboxd.com/film/notting-hill/",
+    "film_id": "51601",
+    "average_rating": 3.68
+  },
+  {
+    "slug": "in-the-mood-for-love",
+    "title": "In the Mood for Love",
+    "url": "https://letterboxd.com/film/in-the-mood-for-love/",
+    "film_id": "51309",
+    "average_rating": 4.38
+  },
+  {
+    "slug": "crazy-stupid-love",
+    "title": "Crazy, Stupid, Love.",
+    "url": "https://letterboxd.com/film/crazy-stupid-love/",
+    "film_id": "15051",
+    "average_rating": 3.71
+  },
+  {
+    "slug": "wicked-for-good",
+    "title": "Wicked: For Good",
+    "url": "https://letterboxd.com/film/wicked-for-good/",
+    "film_id": "871148",
+    "average_rating": 3.41
+  },
+  {
+    "slug": "your-name",
+    "title": "Your Name.",
+    "url": "https://letterboxd.com/film/your-name/",
+    "film_id": "307684",
+    "average_rating": 4.23
+  },
+  {
+    "slug": "we-live-in-time",
+    "title": "We Live in Time",
+    "url": "https://letterboxd.com/film/we-live-in-time/",
+    "film_id": "991786",
+    "average_rating": 3.66
+  },
+  {
+    "slug": "wuthering-heights-2026",
+    "title": "Wuthering Heights",
+    "url": "https://letterboxd.com/film/wuthering-heights-2026/",
+    "film_id": "1196911",
+    "average_rating": 2.77
+  },
+  {
+    "slug": "the-lobster",
+    "title": "The Lobster",
+    "url": "https://letterboxd.com/film/the-lobster/",
+    "film_id": "178123",
+    "average_rating": 3.75
+  },
+  {
+    "slug": "the-great-gatsby-2013",
+    "title": "The Great Gatsby",
+    "url": "https://letterboxd.com/film/the-great-gatsby-2013/",
+    "film_id": "285",
+    "average_rating": 3.46
+  },
+  {
+    "slug": "the-worst-person-in-the-world",
+    "title": "The Worst Person in the World",
+    "url": "https://letterboxd.com/film/the-worst-person-in-the-world/",
+    "film_id": "585258",
+    "average_rating": 4.08
+  },
+  {
+    "slug": "no-hard-feelings-2023",
+    "title": "No Hard Feelings",
+    "url": "https://letterboxd.com/film/no-hard-feelings-2023/",
+    "film_id": "795897",
+    "average_rating": 2.96
+  },
+  {
+    "slug": "love-actually",
+    "title": "Love Actually",
+    "url": "https://letterboxd.com/film/love-actually/",
+    "film_id": "51602",
+    "average_rating": 3.5
+  },
+  {
+    "slug": "moonrise-kingdom",
+    "title": "Moonrise Kingdom",
+    "url": "https://letterboxd.com/film/moonrise-kingdom/",
+    "film_id": "70105",
+    "average_rating": 4.03
+  },
+  {
+    "slug": "me-before-you",
+    "title": "Me Before You",
+    "url": "https://letterboxd.com/film/me-before-you/",
+    "film_id": "223393",
+    "average_rating": 3.54
+  },
+  {
+    "slug": "the-handmaiden",
+    "title": "The Handmaiden",
+    "url": "https://letterboxd.com/film/the-handmaiden/",
+    "film_id": "216086",
+    "average_rating": 4.39
+  },
+  {
+    "slug": "pretty-woman",
+    "title": "Pretty Woman",
+    "url": "https://letterboxd.com/film/pretty-woman/",
+    "film_id": "51936",
+    "average_rating": 3.71
+  },
+  {
+    "slug": "the-princess-bride",
+    "title": "The Princess Bride",
+    "url": "https://letterboxd.com/film/the-princess-bride/",
+    "film_id": "50226",
+    "average_rating": 4.1
+  },
+  {
+    "slug": "vertigo",
+    "title": "Vertigo",
+    "url": "https://letterboxd.com/film/vertigo/",
+    "film_id": "51669",
+    "average_rating": 4.22
+  },
+  {
+    "slug": "before-sunset",
+    "title": "Before Sunset",
+    "url": "https://letterboxd.com/film/before-sunset/",
+    "film_id": "51970",
+    "average_rating": 4.31
+  },
+  {
+    "slug": "pitch-perfect",
+    "title": "Pitch Perfect",
+    "url": "https://letterboxd.com/film/pitch-perfect/",
+    "film_id": "90896",
+    "average_rating": 3.62
+  },
+  {
+    "slug": "the-fall-guy-2024",
+    "title": "The Fall Guy",
+    "url": "https://letterboxd.com/film/the-fall-guy-2024/",
+    "film_id": "667550",
+    "average_rating": 3.39
+  },
+  {
+    "slug": "fallen-angels",
+    "title": "Fallen Angels",
+    "url": "https://letterboxd.com/film/fallen-angels/",
+    "film_id": "45489",
+    "average_rating": 4.16
+  },
+  {
+    "slug": "chungking-express",
+    "title": "Chungking Express",
+    "url": "https://letterboxd.com/film/chungking-express/",
+    "film_id": "45602",
+    "average_rating": 4.28
+  },
+  {
+    "slug": "casablanca",
+    "title": "Casablanca",
+    "url": "https://letterboxd.com/film/casablanca/",
+    "film_id": "51770",
+    "average_rating": 4.28
+  },
+  {
+    "slug": "the-princess-diaries",
+    "title": "The Princess Diaries",
+    "url": "https://letterboxd.com/film/the-princess-diaries/",
+    "film_id": "46753",
+    "average_rating": 3.71
+  },
+  {
+    "slug": "the-shape-of-water",
+    "title": "The Shape of Water",
+    "url": "https://letterboxd.com/film/the-shape-of-water/",
+    "film_id": "333308",
+    "average_rating": 3.67
+  },
+  {
+    "slug": "but-im-a-cheerleader",
+    "title": "But I'm a Cheerleader",
+    "url": "https://letterboxd.com/film/but-im-a-cheerleader/",
+    "film_id": "38800",
+    "average_rating": 4.01
+  },
+  {
+    "slug": "babygirl-2024",
+    "title": "Babygirl",
+    "url": "https://letterboxd.com/film/babygirl-2024/",
+    "film_id": "989125",
+    "average_rating": 2.69
+  },
+  {
+    "slug": "the-parent-trap-1998",
+    "title": "The Parent Trap",
+    "url": "https://letterboxd.com/film/the-parent-trap-1998/",
+    "film_id": "46794",
+    "average_rating": 3.81
+  },
+  {
+    "slug": "people-we-meet-on-vacation",
+    "title": "People We Meet on Vacation",
+    "url": "https://letterboxd.com/film/people-we-meet-on-vacation/",
+    "film_id": "932856",
+    "average_rating": 3.17
+  },
+  {
+    "slug": "grease",
+    "title": "Grease",
+    "url": "https://letterboxd.com/film/grease/",
+    "film_id": "51503",
+    "average_rating": 3.56
+  },
+  {
+    "slug": "to-all-the-boys-ive-loved-before",
+    "title": "To All the Boys I've Loved Before",
+    "url": "https://letterboxd.com/film/to-all-the-boys-ive-loved-before/",
+    "film_id": "397942",
+    "average_rating": 3.21
+  },
+  {
+    "slug": "the-holiday",
+    "title": "The Holiday",
+    "url": "https://letterboxd.com/film/the-holiday/",
+    "film_id": "50953",
+    "average_rating": 3.61
+  }
+]

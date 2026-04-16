@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "parasite-2019",
+    "title": "Parasite",
+    "url": "https://letterboxd.com/film/parasite-2019/",
+    "film_id": "426406",
+    "average_rating": 4.53
+  },
+  {
+    "slug": "barbie",
+    "title": "Barbie",
+    "url": "https://letterboxd.com/film/barbie/",
+    "film_id": "277064",
+    "average_rating": 3.7
+  },
+  {
+    "slug": "la-la-land",
+    "title": "La La Land",
+    "url": "https://letterboxd.com/film/la-la-land/",
+    "film_id": "240344",
+    "average_rating": 4.12
+  },
+  {
+    "slug": "the-truman-show",
+    "title": "The Truman Show",
+    "url": "https://letterboxd.com/film/the-truman-show/",
+    "film_id": "27256",
+    "average_rating": 4.22
+  },
+  {
+    "slug": "pulp-fiction",
+    "title": "Pulp Fiction",
+    "url": "https://letterboxd.com/film/pulp-fiction/",
+    "film_id": "51444",
+    "average_rating": 4.24
+  },
+  {
+    "slug": "everything-everywhere-all-at-once",
+    "title": "Everything Everywhere All at Once",
+    "url": "https://letterboxd.com/film/everything-everywhere-all-at-once/",
+    "film_id": "474474",
+    "average_rating": 4.25
+  },
+  {
+    "slug": "10-things-i-hate-about-you",
+    "title": "10 Things I Hate About You",
+    "url": "https://letterboxd.com/film/10-things-i-hate-about-you/",
+    "film_id": "49047",
+    "average_rating": 4.05
+  },
+  {
+    "slug": "knives-out-2019",
+    "title": "Knives Out",
+    "url": "https://letterboxd.com/film/knives-out-2019/",
+    "film_id": "475370",
+    "average_rating": 3.96
+  },
+  {
+    "slug": "the-wolf-of-wall-street",
+    "title": "The Wolf of Wall Street",
+    "url": "https://letterboxd.com/film/the-wolf-of-wall-street/",
+    "film_id": "86114",
+    "average_rating": 3.99
+  },
+  {
+    "slug": "forrest-gump",
+    "title": "Forrest Gump",
+    "url": "https://letterboxd.com/film/forrest-gump/",
+    "film_id": "2704",
+    "average_rating": 4.17
+  },
+  {
+    "slug": "the-grand-budapest-hotel",
+    "title": "The Grand Budapest Hotel",
+    "url": "https://letterboxd.com/film/the-grand-budapest-hotel/",
+    "film_id": "95113",
+    "average_rating": 4.24
+  },
+  {
+    "slug": "saltburn",
+    "title": "Saltburn",
+    "url": "https://letterboxd.com/film/saltburn/",
+    "film_id": "835774",
+    "average_rating": 3.36
+  },
+  {
+    "slug": "lady-bird",
+    "title": "Lady Bird",
+    "url": "https://letterboxd.com/film/lady-bird/",
+    "film_id": "326279",
+    "average_rating": 3.82
+  },
+  {
+    "slug": "500-days-of-summer",
+    "title": "(500) Days of Summer",
+    "url": "https://letterboxd.com/film/500-days-of-summer/",
+    "film_id": "39350",
+    "average_rating": 3.65
+  },
+  {
+    "slug": "one-battle-after-another",
+    "title": "One Battle After Another",
+    "url": "https://letterboxd.com/film/one-battle-after-another/",
+    "film_id": "951277",
+    "average_rating": 4.15
+  },
+  {
+    "slug": "poor-things-2023",
+    "title": "Poor Things",
+    "url": "https://letterboxd.com/film/poor-things-2023/",
+    "film_id": "710352",
+    "average_rating": 3.93
+  },
+  {
+    "slug": "ratatouille",
+    "title": "Ratatouille",
+    "url": "https://letterboxd.com/film/ratatouille/",
+    "film_id": "50558",
+    "average_rating": 4.23
+  },
+  {
+    "slug": "fantastic-mr-fox",
+    "title": "Fantastic Mr. Fox",
+    "url": "https://letterboxd.com/film/fantastic-mr-fox/",
+    "film_id": "46344",
+    "average_rating": 4.3
+  },
+  {
+    "slug": "the-menu-2022",
+    "title": "The Menu",
+    "url": "https://letterboxd.com/film/the-menu-2022/",
+    "film_id": "521323",
+    "average_rating": 3.52
+  },
+  {
+    "slug": "once-upon-a-time-in-hollywood",
+    "title": "Once Upon a Time... in Hollywood",
+    "url": "https://letterboxd.com/film/once-upon-a-time-in-hollywood/",
+    "film_id": "397859",
+    "average_rating": 3.77
+  },
+  {
+    "slug": "anora",
+    "title": "Anora",
+    "url": "https://letterboxd.com/film/anora/",
+    "film_id": "959540",
+    "average_rating": 3.79
+  },
+  {
+    "slug": "mean-girls",
+    "title": "Mean Girls",
+    "url": "https://letterboxd.com/film/mean-girls/",
+    "film_id": "46049",
+    "average_rating": 3.82
+  },
+  {
+    "slug": "the-devil-wears-prada",
+    "title": "The Devil Wears Prada",
+    "url": "https://letterboxd.com/film/the-devil-wears-prada/",
+    "film_id": "51712",
+    "average_rating": 3.84
+  },
+  {
+    "slug": "little-miss-sunshine",
+    "title": "Little Miss Sunshine",
+    "url": "https://letterboxd.com/film/little-miss-sunshine/",
+    "film_id": "51379",
+    "average_rating": 4.21
+  },
+  {
+    "slug": "deadpool-wolverine",
+    "title": "Deadpool & Wolverine",
+    "url": "https://letterboxd.com/film/deadpool-wolverine/",
+    "film_id": "462870",
+    "average_rating": 3.44
+  },
+  {
+    "slug": "mickey-17",
+    "title": "Mickey 17",
+    "url": "https://letterboxd.com/film/mickey-17/",
+    "film_id": "620281",
+    "average_rating": 3.56
+  },
+  {
+    "slug": "scott-pilgrim-vs-the-world",
+    "title": "Scott Pilgrim vs. the World",
+    "url": "https://letterboxd.com/film/scott-pilgrim-vs-the-world/",
+    "film_id": "37833",
+    "average_rating": 3.88
+  },
+  {
+    "slug": "glass-onion",
+    "title": "Glass Onion",
+    "url": "https://letterboxd.com/film/glass-onion/",
+    "film_id": "586723",
+    "average_rating": 3.37
+  },
+  {
+    "slug": "inside-out-2-2024",
+    "title": "Inside Out 2",
+    "url": "https://letterboxd.com/film/inside-out-2-2024/",
+    "film_id": "921578",
+    "average_rating": 3.54
+  },
+  {
+    "slug": "inside-out-2015",
+    "title": "Inside Out",
+    "url": "https://letterboxd.com/film/inside-out-2015/",
+    "film_id": "113284",
+    "average_rating": 3.83
+  },
+  {
+    "slug": "back-to-the-future",
+    "title": "Back to the Future",
+    "url": "https://letterboxd.com/film/back-to-the-future/",
+    "film_id": "51945",
+    "average_rating": 4.21
+  },
+  {
+    "slug": "wake-up-dead-man",
+    "title": "Wake Up Dead Man",
+    "url": "https://letterboxd.com/film/wake-up-dead-man/",
+    "film_id": "729113",
+    "average_rating": 3.78
+  },
+  {
+    "slug": "up",
+    "title": "Up",
+    "url": "https://letterboxd.com/film/up/",
+    "film_id": "43302",
+    "average_rating": 4.1
+  },
+  {
+    "slug": "home-alone",
+    "title": "Home Alone",
+    "url": "https://letterboxd.com/film/home-alone/",
+    "film_id": "51381",
+    "average_rating": 3.85
+  },
+  {
+    "slug": "bugonia",
+    "title": "Bugonia",
+    "url": "https://letterboxd.com/film/bugonia/",
+    "film_id": "625400",
+    "average_rating": 3.85
+  },
+  {
+    "slug": "jojo-rabbit",
+    "title": "Jojo Rabbit",
+    "url": "https://letterboxd.com/film/jojo-rabbit/",
+    "film_id": "444600",
+    "average_rating": 4.04
+  },
+  {
+    "slug": "shrek",
+    "title": "Shrek",
+    "url": "https://letterboxd.com/film/shrek/",
+    "film_id": "51344",
+    "average_rating": 4.12
+  },
+  {
+    "slug": "how-to-lose-a-guy-in-10-days",
+    "title": "How to Lose a Guy in 10 Days",
+    "url": "https://letterboxd.com/film/how-to-lose-a-guy-in-10-days/",
+    "film_id": "46715",
+    "average_rating": 3.79
+  },
+  {
+    "slug": "deadpool",
+    "title": "Deadpool",
+    "url": "https://letterboxd.com/film/deadpool/",
+    "film_id": "220575",
+    "average_rating": 3.69
+  },
+  {
+    "slug": "bullet-train",
+    "title": "Bullet Train",
+    "url": "https://letterboxd.com/film/bullet-train/",
+    "film_id": "641961",
+    "average_rating": 3.6
+  },
+  {
+    "slug": "mamma-mia",
+    "title": "Mamma Mia!",
+    "url": "https://letterboxd.com/film/mamma-mia/",
+    "film_id": "45120",
+    "average_rating": 3.85
+  },
+  {
+    "slug": "the-holdovers",
+    "title": "The Holdovers",
+    "url": "https://letterboxd.com/film/the-holdovers/",
+    "film_id": "755564",
+    "average_rating": 4.25
+  },
+  {
+    "slug": "superbad",
+    "title": "Superbad",
+    "url": "https://letterboxd.com/film/superbad/",
+    "film_id": "47776",
+    "average_rating": 3.89
+  },
+  {
+    "slug": "dont-look-up-2021",
+    "title": "Don't Look Up",
+    "url": "https://letterboxd.com/film/dont-look-up-2021/",
+    "film_id": "572255",
+    "average_rating": 3.03
+  },
+  {
+    "slug": "the-breakfast-club",
+    "title": "The Breakfast Club",
+    "url": "https://letterboxd.com/film/the-breakfast-club/",
+    "film_id": "50518",
+    "average_rating": 3.76
+  },
+  {
+    "slug": "kpop-demon-hunters",
+    "title": "KPop Demon Hunters",
+    "url": "https://letterboxd.com/film/kpop-demon-hunters/",
+    "film_id": "720953",
+    "average_rating": 3.55
+  },
+  {
+    "slug": "toy-story",
+    "title": "Toy Story",
+    "url": "https://letterboxd.com/film/toy-story/",
+    "film_id": "51290",
+    "average_rating": 4.11
+  },
+  {
+    "slug": "lost-in-translation",
+    "title": "Lost in Translation",
+    "url": "https://letterboxd.com/film/lost-in-translation/",
+    "film_id": "51898",
+    "average_rating": 3.76
+  },
+  {
+    "slug": "anyone-but-you",
+    "title": "Anyone But You",
+    "url": "https://letterboxd.com/film/anyone-but-you/",
+    "film_id": "966990",
+    "average_rating": 2.82
+  },
+  {
+    "slug": "monsters-inc",
+    "title": "Monsters, Inc.",
+    "url": "https://letterboxd.com/film/monsters-inc/",
+    "film_id": "51535",
+    "average_rating": 4.08
+  },
+  {
+    "slug": "bottoms",
+    "title": "Bottoms",
+    "url": "https://letterboxd.com/film/bottoms/",
+    "film_id": "731222",
+    "average_rating": 3.8
+  },
+  {
+    "slug": "zootopia-2",
+    "title": "Zootopia 2",
+    "url": "https://letterboxd.com/film/zootopia-2/",
+    "film_id": "977342",
+    "average_rating": 3.7
+  },
+  {
+    "slug": "thor-ragnarok",
+    "title": "Thor: Ragnarok",
+    "url": "https://letterboxd.com/film/thor-ragnarok/",
+    "film_id": "209382",
+    "average_rating": 3.7
+  },
+  {
+    "slug": "amelie",
+    "title": "Amélie",
+    "url": "https://letterboxd.com/film/amelie/",
+    "film_id": "51858",
+    "average_rating": 4.19
+  },
+  {
+    "slug": "puss-in-boots-the-last-wish",
+    "title": "Puss in Boots: The Last Wish",
+    "url": "https://letterboxd.com/film/puss-in-boots-the-last-wish/",
+    "film_id": "242285",
+    "average_rating": 4.13
+  },
+  {
+    "slug": "clueless",
+    "title": "Clueless",
+    "url": "https://letterboxd.com/film/clueless/",
+    "film_id": "46998",
+    "average_rating": 3.69
+  },
+  {
+    "slug": "shrek-2",
+    "title": "Shrek 2",
+    "url": "https://letterboxd.com/film/shrek-2/",
+    "film_id": "51343",
+    "average_rating": 4.12
+  },
+  {
+    "slug": "juno",
+    "title": "Juno",
+    "url": "https://letterboxd.com/film/juno/",
+    "film_id": "48051",
+    "average_rating": 3.75
+  },
+  {
+    "slug": "the-lion-king",
+    "title": "The Lion King",
+    "url": "https://letterboxd.com/film/the-lion-king/",
+    "film_id": "47677",
+    "average_rating": 4.23
+  },
+  {
+    "slug": "zootopia",
+    "title": "Zootopia",
+    "url": "https://letterboxd.com/film/zootopia/",
+    "film_id": "192410",
+    "average_rating": 3.76
+  },
+  {
+    "slug": "legally-blonde",
+    "title": "Legally Blonde",
+    "url": "https://letterboxd.com/film/legally-blonde/",
+    "film_id": "47586",
+    "average_rating": 3.83
+  },
+  {
+    "slug": "wonka",
+    "title": "Wonka",
+    "url": "https://letterboxd.com/film/wonka/",
+    "film_id": "706083",
+    "average_rating": 3.16
+  },
+  {
+    "slug": "13-going-on-30-3",
+    "title": "13 Going on 30",
+    "url": "https://letterboxd.com/film/13-going-on-30-3/",
+    "film_id": "46551",
+    "average_rating": 3.64
+  },
+  {
+    "slug": "when-harry-met-sally",
+    "title": "When Harry Met Sally...",
+    "url": "https://letterboxd.com/film/when-harry-met-sally/",
+    "film_id": "51485",
+    "average_rating": 4.07
+  },
+  {
+    "slug": "jennifers-body",
+    "title": "Jennifer's Body",
+    "url": "https://letterboxd.com/film/jennifers-body/",
+    "film_id": "39305",
+    "average_rating": 3.46
+  },
+  {
+    "slug": "a-minecraft-movie",
+    "title": "A Minecraft Movie",
+    "url": "https://letterboxd.com/film/a-minecraft-movie/",
+    "film_id": "854691",
+    "average_rating": 2.45
+  },
+  {
+    "slug": "the-hangover",
+    "title": "The Hangover",
+    "url": "https://letterboxd.com/film/the-hangover/",
+    "film_id": "40100",
+    "average_rating": 3.73
+  },
+  {
+    "slug": "fargo",
+    "title": "Fargo",
+    "url": "https://letterboxd.com/film/fargo/",
+    "film_id": "51781",
+    "average_rating": 4.15
+  },
+  {
+    "slug": "the-super-mario-bros-movie",
+    "title": "The Super Mario Bros. Movie",
+    "url": "https://letterboxd.com/film/the-super-mario-bros-movie/",
+    "film_id": "432302",
+    "average_rating": 3.21
+  },
+  {
+    "slug": "notting-hill",
+    "title": "Notting Hill",
+    "url": "https://letterboxd.com/film/notting-hill/",
+    "film_id": "51601",
+    "average_rating": 3.68
+  },
+  {
+    "slug": "beetlejuice",
+    "title": "Beetlejuice",
+    "url": "https://letterboxd.com/film/beetlejuice/",
+    "film_id": "49530",
+    "average_rating": 3.73
+  },
+  {
+    "slug": "babylon-2022",
+    "title": "Babylon",
+    "url": "https://letterboxd.com/film/babylon-2022/",
+    "film_id": "542773",
+    "average_rating": 3.87
+  }
+]

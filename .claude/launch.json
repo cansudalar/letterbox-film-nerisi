@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "letterbox-app",
+      "runtimeExecutable": ".venv/Scripts/streamlit.exe",
+      "runtimeArgs": [
+        "run",
+        "app.py",
+        "--server.port=8501",
+        "--server.headless=true",
+        "--browser.gatherUsageStats=false"
+      ],
+      "port": 8501
+    }
+  ]
+}
